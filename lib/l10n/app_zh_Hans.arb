@@ -34,15 +34,17 @@
   "helpTooltip": "帮助与指南",
   "helpTitle": "包装规格组合规划指南",
   "helpProblemSolvedTitle": "解决的问题",
-  "helpProblemSolvedContent": "离线计算满足目标需求数量时的固定包装规格组合，优先将多余超额数量降至最低，其次将总包装件数降至最少。",
+  "helpProblemSolvedContent": "将最多 5 种包装规格组合起来，找出总数不少于目标数量且余量最少的组合。若多个组合余量相同，优先选包装总数最少的，其次选用更多大规格包装的。",
   "helpHowToUseTitle": "使用方法",
-  "helpHowToUseContent": "输入目标所需数量以及用逗号分隔的可选包装规格（如 50, 20, 10），然后点击“查找最佳组合”。",
+  "helpHowToUseContent": "输入目标数量，并用英文逗号（,）分隔输入包装规格（例如：6, 10），然后点按“查找组合”。包装规格会按从大到小整理后重新显示。“重置”会清空两个输入框和结果。",
   "helpReadingResultsTitle": "查看结果",
-  "helpReadingResultsContent": "显示每种包装规格需采购的件数、最终交付的总数量、超额多余数量以及总包装盒数。",
+  "helpReadingResultsContent": "“最佳组合”为每种用到的规格显示一行“包数 × 规格 = 数量”，从小规格开始。下方的总数量是各行之和，目标数量是您输入的目标，余量是总数量减去目标，包装总数是所有包装的数量。",
   "helpExampleTitle": "示例",
-  "helpExampleContent": "目标: 70件 | 可选规格: 25, 10\n结果: 2盒25件装 + 2盒10件装 = 正好70件 (超额 0件，共 4盒)。",
+  "helpExampleContent": "目标数量 26，包装规格 6, 10。\n最佳组合：1 × 6 = 6，2 × 10 = 20。总数量：26，余量：0，包装总数：3。若目标为 25，会显示同一组合，余量：1。",
   "helpLimitsTitle": "验证与限制",
-  "helpLimitsContent": "整数规划数学算法工具。不考虑供应商实际即时库存、批量折扣价格、起订量限制或运费等商业变数。",
+  "helpLimitsContent": "目标数量和每个包装规格都必须是 1 到 100000 的整数。请输入 1 至 5 个不同规格，逗号之间不能留空。只比较数量，不考虑价格、重量、尺寸、库存、替代品、运输、保质期或卖家的混搭规则。",
   "helpDataAndPrivacyTitle": "本地数据与广告",
-  "helpDataAndPrivacyContent": "所有计算均在本地离线执行，无网络数据上传。屏幕下方展示标准Google AdMob横幅广告。"
+  "helpDataAndPrivacyContent": "计算在设备上完成。目标数量和包装规格不会被保存或发送，关闭应用后即清除；设备上只保存您选择的语言。屏幕底部会显示标准横幅广告，加载广告需要联网。",
+  "adPrivacyOptions": "广告隐私选项",
+  "adPrivacyError": "暂时无法打开隐私选项，请稍后重试。"
 }

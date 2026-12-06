@@ -1,4 +1,5 @@
 import 'dart:async';
+
 import 'help_page.dart';
 
 import 'package:flutter/material.dart';
@@ -135,6 +136,10 @@ class _HomePageState extends State<HomePage> {
   @override
   Widget build(BuildContext context) {
     final localizations = AppLocalizations.of(context);
+    // Numeric and comma-separated technical input stays left-to-right.
+    final inputAlign = Directionality.of(context) == TextDirection.rtl
+        ? TextAlign.right
+        : TextAlign.left;
     return Scaffold(
       appBar: AppBar(
         title: Text(
@@ -171,6 +176,8 @@ class _HomePageState extends State<HomePage> {
                         TextField(
                           key: const ValueKey('target-input'),
                           controller: _targetController,
+                          textDirection: TextDirection.ltr,
+                          textAlign: inputAlign,
                           keyboardType: TextInputType.number,
                           inputFormatters: [
                             LengthLimitingTextInputFormatter(12),
@@ -186,6 +193,8 @@ class _HomePageState extends State<HomePage> {
                         TextField(
                           key: const ValueKey('pack-sizes-input'),
                           controller: _packSizesController,
+                          textDirection: TextDirection.ltr,
+                          textAlign: inputAlign,
                           keyboardType: TextInputType.text,
                           textInputAction: TextInputAction.done,
                           onSubmitted: (_) => _findMix(),
@@ -201,6 +210,7 @@ class _HomePageState extends State<HomePage> {
                         Row(
                           children: [
                             Expanded(
+                              flex: 3,
                               child: FilledButton.icon(
                                 key: const ValueKey('find-mix'),
                                 onPressed: _findMix,
@@ -209,10 +219,16 @@ class _HomePageState extends State<HomePage> {
                               ),
                             ),
                             const SizedBox(width: 8),
-                            OutlinedButton(
-                              key: const ValueKey('reset'),
-                              onPressed: _reset,
-                              child: Text(localizations.reset),
+                            Flexible(
+                              flex: 2,
+                              child: OutlinedButton(
+                                key: const ValueKey('reset'),
+                                onPressed: _reset,
+                                child: Text(
+                                  localizations.reset,
+                                  textAlign: TextAlign.center,
+                                ),
+                              ),
                             ),
                           ],
                         ),
@@ -255,6 +271,7 @@ class _ResultPanel extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final localizations = AppLocalizations.of(context);
+    final isRtl = Directionality.of(context) == TextDirection.rtl;
     final usedIndexes = <int>[
       for (var index = result.packSizes.length - 1; index >= 0; index--)
         if (result.counts[index] > 0) index,
@@ -272,9 +289,11 @@ class _ResultPanel extends StatelessWidget {
                   color: Theme.of(context).colorScheme.primary,
                 ),
                 const SizedBox(width: 8),
-                Text(
-                  localizations.bestMix,
-                  style: Theme.of(context).textTheme.titleMedium,
+                Expanded(
+                  child: Text(
+                    localizations.bestMix,
+                    style: Theme.of(context).textTheme.titleMedium,
+                  ),
                 ),
               ],
             ),
@@ -288,6 +307,10 @@ class _ResultPanel extends StatelessWidget {
                     result.packSizes[index],
                     result.counts[index] * result.packSizes[index],
                   ),
+                  key: ValueKey('mix-line-${result.packSizes[index]}'),
+                  // Keep "count × size = units" in arithmetic order in RTL.
+                  textDirection: TextDirection.ltr,
+                  textAlign: isRtl ? TextAlign.right : TextAlign.left,
                   style: Theme.of(context).textTheme.bodyLarge,
                 ),
               ),
@@ -350,17 +373,17 @@ class _Footer extends StatelessWidget {
             ),
             const SizedBox(width: 4),
             IconButton(
-                    icon: const Icon(Icons.help_outline),
-                    tooltip: AppLocalizations.of(context).helpTooltip,
-                    onPressed: () {
-                      Navigator.of(context).push(
-                        MaterialPageRoute<void>(
-                          builder: (context) => const HelpPage(),
-                        ),
-                      );
-                    },
+              icon: const Icon(Icons.help_outline),
+              tooltip: AppLocalizations.of(context).helpTooltip,
+              onPressed: () {
+                Navigator.of(context).push(
+                  MaterialPageRoute<void>(
+                    builder: (context) => const HelpPage(),
                   ),
-                  const SizedBox(width: 8),
+                );
+              },
+            ),
+            const SizedBox(width: 8),
 
             Flexible(
               child: TextButton.icon(

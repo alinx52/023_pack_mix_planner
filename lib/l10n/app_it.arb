@@ -34,15 +34,17 @@
   "helpTooltip": "Guida e aiuto",
   "helpTitle": "Guida alla combinazione confezioni",
   "helpProblemSolvedTitle": "Problema risolto",
-  "helpProblemSolvedContent": "Trova la combinazione ottimale di confezioni fisse per raggiungere la quantità target, riducendo le eccedenze e il numero di pacchi.",
+  "helpProblemSolvedContent": "Trova la combinazione di fino a cinque dimensioni di confezione che raggiunge almeno la quantità obiettivo con la minore eccedenza. Se più combinazioni hanno la stessa eccedenza, sceglie quella con meno confezioni e poi quella che usa più confezioni grandi.",
   "helpHowToUseTitle": "Come usare",
-  "helpHowToUseContent": "Inserisci la quantità desiderata e i formati disponibili separati da virgola (es. 50, 20, 10), quindi tocca Trova combinazione.",
+  "helpHowToUseContent": "Inserisci la Quantità obiettivo e le Dimensioni confezioni separate da virgole (ad esempio 6, 10), poi tocca Trova combinazione. Le dimensioni vengono ordinate dalla più grande alla più piccola e mostrate di nuovo. Reimposta cancella entrambi i campi e il risultato.",
   "helpReadingResultsTitle": "Lettura dei risultati",
-  "helpReadingResultsContent": "Mostra il numero esatto di confezioni per formato, la quantità totale fornita, le unità eccedenti e il totale dei colli.",
+  "helpReadingResultsContent": "Combinazione migliore mostra una riga per ogni dimensione usata, nel formato confezioni × dimensione = unità, partendo dalla più piccola. Sotto, Unità totali è la somma di queste righe, Quantità obiettivo ripete il tuo obiettivo, Eccedenza è il totale meno l’obiettivo e Confezioni totali conta tutte le confezioni.",
   "helpExampleTitle": "Esempio",
-  "helpExampleContent": "Target: 70 unità | Formati: 25, 10\nRisultato: 2x confezioni da 25 + 2x da 10 = Esattamente 70 (0 eccedenza, 4 confezioni).",
+  "helpExampleContent": "Quantità obiettivo 26, Dimensioni confezioni 6, 10.\nCombinazione migliore: 1 × 6 = 6 e 2 × 10 = 20. Unità totali: 26, Eccedenza: 0, Confezioni totali: 3. Con un obiettivo di 25 compare la stessa combinazione con Eccedenza: 1.",
   "helpLimitsTitle": "Validazione e limitazioni",
-  "helpLimitsContent": "Calcolatore di ottimizzazione matematica. Non tiene conto di giacenze reali dei fornitori, sconti quantità o costi di spedizione.",
+  "helpLimitsContent": "La quantità obiettivo e ogni dimensione di confezione devono essere numeri interi da 1 a 100000. Inserisci da 1 a 5 dimensioni diverse, senza voci vuote tra le virgole. Si confrontano solo le quantità: prezzo, peso, ingombro, scorte, sostituzioni, spedizione, scadenza e regole di combinazione del venditore non sono considerati.",
   "helpDataAndPrivacyTitle": "Dati locali e annunci",
-  "helpDataAndPrivacyContent": "Tutti i calcoli avvengono localmente sul dispositivo senza connessione internet. È visibile un banner AdMob standard."
+  "helpDataAndPrivacyContent": "I calcoli avvengono sul dispositivo. La quantità obiettivo e le dimensioni non vengono salvate né inviate e si cancellano alla chiusura dell’app; sul dispositivo viene salvata solo la lingua scelta. In fondo allo schermo compare un banner pubblicitario standard che richiede una connessione a Internet.",
+  "adPrivacyOptions": "Privacy degli annunci",
+  "adPrivacyError": "Le opzioni sulla privacy non sono disponibili. Riprova più tardi."
 }

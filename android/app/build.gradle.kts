@@ -8,6 +8,8 @@ plugins {
 
 
 
+
+
 // app_factory admob: begin
 val factoryAdMobProperties = Properties()
 val factoryAdMobPropertiesFile = rootProject.file("admob.properties")
@@ -65,6 +67,8 @@ android {
 
     
 
+    
+
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
         applicationId = "com.alinxs.apps.pack_mix_planner"
         // You can update the following values to match your application needs.
@@ -81,6 +85,8 @@ android {
         versionCode = flutter.versionCode
         versionName = flutter.versionName
     }
+
+    
 
     
 

@@ -133,40 +133,47 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get helpProblemSolvedContent =>
-      'Vindt de optimale combinatie van vaste verpakkingsgroottes voor een doelhoeveelheid met minimaal overschot en minimale doosaantallen.';
+      'Zoekt de combinatie van maximaal vijf verpakkingsgroottes die minstens je doelhoeveelheid haalt met het kleinste overschot. Hebben meerdere combinaties hetzelfde overschot, dan kiest de app die met de minste verpakkingen en daarna die met meer grote verpakkingen.';
 
   @override
   String get helpHowToUseTitle => 'Gebruiksaanwijzing';
 
   @override
   String get helpHowToUseContent =>
-      'Voer de gewenste hoeveelheid en beschikbare verpakkingsgroottes in (bijv. 50, 20, 10) en tik op Zoeken.';
+      'Vul de Doelhoeveelheid in en de Verpakkingsgroottes gescheiden door komma’s (bijvoorbeeld 6, 10) en tik op Combinatie zoeken. De groottes worden van groot naar klein gesorteerd en opnieuw getoond. Herstellen wist beide velden en het resultaat.';
 
   @override
   String get helpReadingResultsTitle => 'Resultaten aflezen';
 
   @override
   String get helpReadingResultsContent =>
-      'Toont het aantal van elke verpakkingsgrootte, de totale geleverde hoeveelheid, overtollige stuks en het aantal dozen.';
+      'Beste combinatie toont per gebruikte grootte een regel als verpakkingen × grootte = eenheden, beginnend bij de kleinste grootte. Daaronder is Totaal aantal eenheden de som van die regels, Doelhoeveelheid je doel, Overschot het totaal min het doel en Totaal aantal verpakkingen het aantal verpakkingen.';
 
   @override
   String get helpExampleTitle => 'Voorbeeld';
 
   @override
   String get helpExampleContent =>
-      'Doel: 70 stuks | Groottes: 25, 10\nResultaat: 2x pak van 25 + 2x pak van 10 = Exact 70 stuks (0 overschot, 4 pakken totaal).';
+      'Doelhoeveelheid 26, Verpakkingsgroottes 6, 10.\nBeste combinatie: 1 × 6 = 6 en 2 × 10 = 20. Totaal aantal eenheden: 26, Overschot: 0, Totaal aantal verpakkingen: 3. Bij een doel van 25 verschijnt dezelfde combinatie met Overschot: 1.';
 
   @override
   String get helpLimitsTitle => 'Validatie & Beperkingen';
 
   @override
   String get helpLimitsContent =>
-      'Gehele-getallenoptimalisatie. Houdt geen rekening met werkelijke voorraden, staffelkortingen of verzendkosten.';
+      'De doelhoeveelheid en elke verpakkingsgrootte moeten gehele getallen van 1 tot 100000 zijn. Vul 1 tot 5 verschillende groottes in, zonder lege items tussen komma’s. Alleen hoeveelheden worden vergeleken: prijs, gewicht, afmetingen, voorraad, vervangingen, verzending, houdbaarheid en mengregels van de verkoper tellen niet mee.';
 
   @override
   String get helpDataAndPrivacyTitle => 'Lokale gegevens & Advertenties';
 
   @override
   String get helpDataAndPrivacyContent =>
-      'Alle berekeningen worden lokaal uitgevoerd zonder internetverbinding. Onderaan staat een standaard AdMob-banner.';
+      'Berekeningen gebeuren op je apparaat. Doelhoeveelheid en groottes worden niet opgeslagen of verzonden en verdwijnen als je de app sluit; alleen je taalkeuze wordt op het apparaat bewaard. Onderaan het scherm staat een standaard banneradvertentie die een internetverbinding nodig heeft.';
+
+  @override
+  String get adPrivacyOptions => 'Privacyopties voor advertenties';
+
+  @override
+  String get adPrivacyError =>
+      'De privacyopties zijn niet beschikbaar. Probeer het later opnieuw.';
 }

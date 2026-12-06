@@ -135,40 +135,47 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get helpProblemSolvedContent =>
-      'Encuentra la combinación óptima de paquetes fijos para alcanzar una cantidad objetivo, minimizando el sobrante y el número de paquetes.';
+      'Busca la combinación de hasta cinco tamaños de paquete que alcanza al menos tu cantidad objetivo con el menor excedente. Si varias combinaciones tienen el mismo excedente, elige la de menos paquetes y, después, la que usa más paquetes grandes.';
 
   @override
   String get helpHowToUseTitle => 'Cómo usar';
 
   @override
   String get helpHowToUseContent =>
-      'Introduce la cantidad deseada y los tamaños de paquete disponibles separados por comas (ej. 50, 20, 10), y pulsa Buscar combinación.';
+      'Introduce la Cantidad objetivo y los Tamaños de paquete separados por comas (por ejemplo, 6, 10) y toca Buscar combinación. Los tamaños se ordenan de mayor a menor y se vuelven a mostrar. Restablecer borra ambos campos y el resultado.';
 
   @override
   String get helpReadingResultsTitle => 'Interpretación de resultados';
 
   @override
   String get helpReadingResultsContent =>
-      'Muestra el desglose de paquetes por tamaño, cantidad total suministrada, unidades sobrantes y número total de bultos.';
+      'Mejor combinación muestra una línea por cada tamaño usado, con la forma paquetes × tamaño = unidades, empezando por el tamaño menor. Debajo, Unidades totales es la suma de esas líneas, Cantidad objetivo repite tu objetivo, Excedente es el total menos el objetivo y Paquetes totales cuenta todos los paquetes.';
 
   @override
   String get helpExampleTitle => 'Ejemplo';
 
   @override
   String get helpExampleContent =>
-      'Objetivo: 70 unidades | Tamaños: 25, 10\nResultado: 2x paquete de 25 + 2x paquete de 10 = Exactamente 70 (0 sobrante, 4 paquetes).';
+      'Cantidad objetivo 26, Tamaños de paquete 6, 10.\nMejor combinación: 1 × 6 = 6 y 2 × 10 = 20. Unidades totales: 26, Excedente: 0, Paquetes totales: 3. Con un objetivo de 25 se muestra la misma combinación con Excedente: 1.';
 
   @override
   String get helpLimitsTitle => 'Validaciones y límites';
 
   @override
   String get helpLimitsContent =>
-      'Calculadora de optimización de enteros. No contempla stock real del proveedor, descuentos por volumen ni gastos de envío.';
+      'La cantidad objetivo y cada tamaño de paquete deben ser números enteros de 1 a 100000. Introduce de 1 a 5 tamaños distintos sin entradas vacías entre comas. Solo se comparan cantidades: no se consideran precio, peso, dimensiones, existencias, sustituciones, envío, caducidad ni las reglas de combinación del vendedor.';
 
   @override
   String get helpDataAndPrivacyTitle => 'Datos locales y anuncios';
 
   @override
   String get helpDataAndPrivacyContent =>
-      'Todos los cálculos se realizan localmente sin comunicación por internet. Se muestra un banner estándar de AdMob.';
+      'Los cálculos se hacen en tu dispositivo. La cantidad objetivo y los tamaños no se guardan ni se envían y se borran al cerrar la app; solo se guarda en el dispositivo el idioma elegido. En la parte inferior de la pantalla aparece un banner publicitario estándar que necesita conexión a internet.';
+
+  @override
+  String get adPrivacyOptions => 'Opciones de privacidad publicitaria';
+
+  @override
+  String get adPrivacyError =>
+      'Las opciones de privacidad no están disponibles. Inténtalo más tarde.';
 }

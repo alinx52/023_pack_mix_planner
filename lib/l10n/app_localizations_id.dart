@@ -131,40 +131,46 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get helpProblemSolvedContent =>
-      'Menemukan kombinasi ukuran kemasan tetap yang optimal untuk memenuhi target jumlah, meminimalkan kelebihan dan jumlah kemasan.';
+      'Mencari campuran hingga lima ukuran kemasan yang mencapai setidaknya jumlah target Anda dengan kelebihan paling sedikit. Jika beberapa campuran memiliki kelebihan yang sama, dipilih yang jumlah kemasannya paling sedikit, lalu yang memakai lebih banyak kemasan besar.';
 
   @override
   String get helpHowToUseTitle => 'Cara Penggunaan';
 
   @override
   String get helpHowToUseContent =>
-      'Masukkan jumlah yang dibutuhkan dan ukuran kemasan yang tersedia dipisahkan tanda koma (mis. 50, 20, 10), lalu ketuk Cari kombinasi.';
+      'Masukkan Jumlah target dan Ukuran kemasan yang dipisahkan koma (misalnya 6, 10), lalu ketuk Cari campuran. Ukuran kemasan dirapikan dari yang terbesar ke terkecil lalu ditampilkan ulang. Atur ulang menghapus kedua kolom dan hasilnya.';
 
   @override
   String get helpReadingResultsTitle => 'Membaca Hasil';
 
   @override
   String get helpReadingResultsContent =>
-      'Menampilkan jumlah setiap ukuran kemasan yang harus dibeli, total barang, kelebihan barang, dan total kemasan.';
+      'Campuran terbaik menampilkan satu baris untuk setiap ukuran yang dipakai, dalam bentuk kemasan × ukuran = unit, dimulai dari ukuran terkecil. Di bawahnya, Total unit adalah jumlah baris-baris itu, Jumlah target adalah target Anda, Kelebihan adalah total unit dikurangi target, dan Total kemasan adalah jumlah semua kemasan.';
 
   @override
   String get helpExampleTitle => 'Contoh';
 
   @override
   String get helpExampleContent =>
-      'Target: 70 unit | Ukuran: 25, 10\nHasil: 2x isi 25 + 2x isi 10 = Tepat 70 unit (0 kelebihan, total 4 kemasan).';
+      'Jumlah target 26, Ukuran kemasan 6, 10.\nCampuran terbaik: 1 × 6 = 6 dan 2 × 10 = 20. Total unit: 26, Kelebihan: 0, Total kemasan: 3. Dengan target 25, campuran yang sama ditampilkan dengan Kelebihan: 1.';
 
   @override
   String get helpLimitsTitle => 'Validasi & Batasan';
 
   @override
   String get helpLimitsContent =>
-      'Kalkulator optimasi bilangan bulat. Tidak memperhitungkan stok riil pemasok, diskon grosir, atau ongkos kirim.';
+      'Jumlah target dan setiap ukuran kemasan harus berupa bilangan bulat dari 1 sampai 100000. Masukkan 1–5 ukuran yang berbeda tanpa entri kosong di antara koma. Hanya jumlah yang dibandingkan: harga, berat, dimensi, stok, pengganti, pengiriman, masa kedaluwarsa, dan aturan pencampuran penjual tidak diperhitungkan.';
 
   @override
   String get helpDataAndPrivacyTitle => 'Data Lokal & Iklan';
 
   @override
   String get helpDataAndPrivacyContent =>
-      'Semua perhitungan berjalan secara lokal tanpa komunikasi internet. Spanduk AdMob ditampilkan di bawah.';
+      'Perhitungan dilakukan di perangkat Anda. Jumlah target dan ukuran kemasan tidak disimpan atau dikirim dan hilang saat aplikasi ditutup; hanya pilihan bahasa yang disimpan di perangkat. Iklan banner standar tampil di bagian bawah layar dan memerlukan koneksi internet.';
+
+  @override
+  String get adPrivacyOptions => 'Opsi privasi iklan';
+
+  @override
+  String get adPrivacyError => 'Opsi privasi tidak tersedia. Coba lagi nanti.';
 }

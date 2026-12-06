@@ -131,40 +131,47 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get helpProblemSolvedContent =>
-      'Tìm sự kết hợp tối ưu giữa các cỡ gói cố định để đáp ứng số lượng mục tiêu, giảm thiểu số dư thừa và số lượng gói.';
+      'Tìm cách kết hợp tối đa năm kích cỡ gói để đạt ít nhất số lượng mục tiêu với phần dư nhỏ nhất. Nếu nhiều cách có cùng phần dư, ứng dụng chọn cách ít gói nhất, sau đó là cách dùng nhiều gói lớn hơn.';
 
   @override
   String get helpHowToUseTitle => 'Cách sử dụng';
 
   @override
   String get helpHowToUseContent =>
-      'Nhập số lượng mục tiêu cần thiết và các kích cỡ gói có sẵn cách nhau bằng dấu phẩy (ví dụ 50, 20, 10), sau đó nhấn Tìm kết hợp tốt nhất.';
+      'Nhập Số lượng mục tiêu và Kích cỡ gói phân cách bằng dấu phẩy (ví dụ 6, 10), rồi nhấn Tìm cách kết hợp. Các kích cỡ được sắp xếp từ lớn đến nhỏ và hiển thị lại. Đặt lại sẽ xóa cả hai ô và kết quả.';
 
   @override
   String get helpReadingResultsTitle => 'Đọc kết quả';
 
   @override
   String get helpReadingResultsContent =>
-      'Hiển thị số lượng chính xác của từng cỡ gói cần đặt, tổng số mặt hàng, số lượng dư thừa và tổng số gói hàng.';
+      'Cách kết hợp tốt nhất hiển thị mỗi kích cỡ được dùng trên một dòng dạng số gói × kích cỡ = số đơn vị, bắt đầu từ kích cỡ nhỏ nhất. Bên dưới, Tổng số đơn vị là tổng các dòng đó, Số lượng mục tiêu là mục tiêu bạn nhập, Phần dư là tổng số đơn vị trừ mục tiêu và Tổng số gói là số gói của tất cả các dòng.';
 
   @override
   String get helpExampleTitle => 'Ví dụ';
 
   @override
   String get helpExampleContent =>
-      'Mục tiêu: 70 đơn vị | Cỡ: 25, 10\nKết quả: 2x gói 25 + 2x gói 10 = Đúng 70 đơn vị (dư 0, tổng cộng 4 gói).';
+      'Số lượng mục tiêu 26, Kích cỡ gói 6, 10.\nCách kết hợp tốt nhất: 1 × 6 = 6 và 2 × 10 = 20. Tổng số đơn vị: 26, Phần dư: 0, Tổng số gói: 3. Với mục tiêu 25, cùng cách kết hợp này được hiển thị với Phần dư: 1.';
 
   @override
   String get helpLimitsTitle => 'Xác thực & Giới hạn';
 
   @override
   String get helpLimitsContent =>
-      'Chỉ là công cụ tối ưu hóa số nguyên. Không tính đến lượng hàng tồn kho thực tế, giảm giá số lượng lớn hoặc phí giao hàng.';
+      'Số lượng mục tiêu và mỗi kích cỡ gói phải là số nguyên từ 1 đến 100000. Nhập 1–5 kích cỡ khác nhau, không để trống giữa các dấu phẩy. Ứng dụng chỉ so sánh số lượng: không tính giá, trọng lượng, kích thước, tồn kho, hàng thay thế, vận chuyển, hạn dùng hay quy định kết hợp của người bán.';
 
   @override
   String get helpDataAndPrivacyTitle => 'Dữ liệu cục bộ & Quảng cáo';
 
   @override
   String get helpDataAndPrivacyContent =>
-      'Tất cả các phép tính chạy hoàn toàn trên thiết bị mà không cần internet. Biểu ngữ AdMob hiển thị ở dưới cùng.';
+      'Việc tính toán diễn ra trên thiết bị của bạn. Số lượng mục tiêu và kích cỡ gói không được lưu hay gửi đi và sẽ mất khi đóng ứng dụng; chỉ ngôn ngữ bạn chọn được lưu trên thiết bị. Một quảng cáo biểu ngữ tiêu chuẩn hiển thị ở cuối màn hình và cần kết nối internet.';
+
+  @override
+  String get adPrivacyOptions => 'Tùy chọn quyền riêng tư quảng cáo';
+
+  @override
+  String get adPrivacyError =>
+      'Tùy chọn quyền riêng tư hiện không khả dụng. Vui lòng thử lại sau.';
 }

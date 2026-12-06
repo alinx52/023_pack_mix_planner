@@ -128,40 +128,46 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get helpProblemSolvedContent =>
-      '고정된 규격의 포장 단위(예: 10개입, 25개입 등)를 조합하여 목표 수량을 맞출 때 초과 수량을 최소화하고 팩 개수를 최소화하는 최적 조합을 오프라인으로 찾습니다.';
+      '포장 단위를 최대 5개까지 조합해 목표 수량 이상이 되면서 초과 수량이 가장 적은 조합을 찾습니다. 초과 수량이 같은 조합이 여럿이면 포장 수가 가장 적은 조합을, 그다음에는 큰 포장을 더 많이 쓰는 조합을 고릅니다.';
 
   @override
   String get helpHowToUseTitle => '사용 방법';
 
   @override
   String get helpHowToUseContent =>
-      '필요한 목표 수량과 구매 가능한 팩 단위 크기들(쉼표로 구분, 예: 50, 20, 10)을 입력한 뒤 최적 조합 찾기 버튼을 누릅니다.';
+      '목표 수량과 포장 단위를 쉼표(,)로 구분해 입력하고(예: 6, 10) 조합 찾기를 누르세요. 입력한 포장 단위는 큰 단위부터 정리되어 다시 표시됩니다. 초기화를 누르면 두 입력값과 결과가 지워집니다.';
 
   @override
   String get helpReadingResultsTitle => '결과 확인';
 
   @override
   String get helpReadingResultsContent =>
-      '각 팩 규격별 필요한 구매 수량, 총 공급 수량, 잉여 초과 수량, 그리고 구매할 총 팩 개수를 명확히 보여줍니다.';
+      '최적 조합에는 사용한 포장 단위마다 \'포장 수 × 포장 단위 = 수량\' 형식의 줄이 작은 단위부터 표시됩니다. 그 아래 총 수량은 모든 줄의 합계, 목표 수량은 입력한 목표, 초과 수량은 총 수량에서 목표를 뺀 값, 총 포장 수는 전체 포장 개수입니다.';
 
   @override
   String get helpExampleTitle => '대표 예시';
 
   @override
   String get helpExampleContent =>
-      '목표: 70개 | 팩 단위: 25, 10\n결과: 25개입 2팩 + 10개입 2팩 = 정확히 70개 (잉여 0개, 총 4팩).';
+      '목표 수량 26, 포장 단위 6, 10.\n최적 조합: 1 × 6 = 6, 2 × 10 = 20. 총 수량: 26, 초과 수량: 0, 총 포장 수: 3. 목표가 25이면 같은 조합이 초과 수량: 1로 표시됩니다.';
 
   @override
   String get helpLimitsTitle => '검증 및 제한사항';
 
   @override
   String get helpLimitsContent =>
-      '정수 최적화 수학 계산기입니다. 공급업체의 실제 재고 유무, 대량 구매 할인 가격, 최소 주문 금액이나 배송비를 보증하지 않습니다.';
+      '목표 수량과 각 포장 단위는 1부터 100000까지의 정수여야 합니다. 서로 다른 포장 단위를 1~5개 입력하고 쉼표 사이를 비워 두지 마세요. 수량만 비교하며 가격, 무게, 크기, 재고, 대체품, 배송, 유효기간, 판매자의 혼합 규칙은 반영하지 않습니다.';
 
   @override
   String get helpDataAndPrivacyTitle => '로컬 데이터 및 광고';
 
   @override
   String get helpDataAndPrivacyContent =>
-      '모든 연산은 인터넷 통신 없이 기기 내부에서만 처리됩니다. 화면 하단에 Google AdMob 표준 배너 광고가 표시됩니다.';
+      '계산은 기기에서 이루어집니다. 목표 수량과 포장 단위는 저장하거나 전송하지 않으며 앱을 닫으면 사라지고, 기기에는 선택한 언어만 저장됩니다. 화면 하단에 표준 배너 광고가 표시되며 광고를 불러오려면 인터넷 연결이 필요합니다.';
+
+  @override
+  String get adPrivacyOptions => '광고 개인정보 설정';
+
+  @override
+  String get adPrivacyError => '개인정보 설정을 열 수 없습니다. 나중에 다시 시도하세요.';
 }

@@ -134,42 +134,49 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get helpProblemSolvedContent =>
-      'Encontra a melhor combinação de pacotes fixos para atingir uma quantidade alvo, minimizando sobras e o total de pacotes.';
+      'Encontra a combinação de até cinco tamanhos de pacote que atinge pelo menos a quantidade desejada com a menor sobra. Se várias combinações tiverem a mesma sobra, escolhe a com menos pacotes e, depois, a que usa mais pacotes grandes.';
 
   @override
   String get helpHowToUseTitle => 'Como usar';
 
   @override
   String get helpHowToUseContent =>
-      'Digite a quantidade desejada e os tamanhos de pacotes separados por vírgula (ex.: 50, 20, 10) e toque em Buscar combinação.';
+      'Informe a Quantidade desejada e os Tamanhos dos pacotes separados por vírgulas (por exemplo, 6, 10) e toque em Encontrar combinação. Os tamanhos são organizados do maior para o menor e exibidos novamente. Redefinir limpa os dois campos e o resultado.';
 
   @override
   String get helpReadingResultsTitle => 'Leitura dos resultados';
 
   @override
   String get helpReadingResultsContent =>
-      'Mostra a quantidade de cada pacote a pedir, o total de itens, as unidades excedentes e o número total de pacotes.';
+      'Melhor combinação mostra uma linha por tamanho usado, no formato pacotes × tamanho = unidades, começando pelo menor tamanho. Abaixo, Total de unidades é a soma dessas linhas, Quantidade desejada repete sua meta, Sobra é o total menos a meta e Total de pacotes conta todos os pacotes.';
 
   @override
   String get helpExampleTitle => 'Exemplo';
 
   @override
   String get helpExampleContent =>
-      'Meta: 70 unidades | Tamanhos: 25, 10\nResultado: 2x pacote de 25 + 2x pacote de 10 = Exatamente 70 (0 sobra, 4 pacotes).';
+      'Quantidade desejada 26, Tamanhos dos pacotes 6, 10.\nMelhor combinação: 1 × 6 = 6 e 2 × 10 = 20. Total de unidades: 26, Sobra: 0, Total de pacotes: 3. Com uma meta de 25, a mesma combinação aparece com Sobra: 1.';
 
   @override
   String get helpLimitsTitle => 'Validação e limites';
 
   @override
   String get helpLimitsContent =>
-      'Calculadora de otimização inteira. Não considera estoque real do fornecedor, descontos por atacado ou frete.';
+      'A quantidade desejada e cada tamanho de pacote devem ser números inteiros de 1 a 100000. Informe de 1 a 5 tamanhos diferentes, sem entradas vazias entre as vírgulas. Só as quantidades são comparadas: preço, peso, dimensões, estoque, substituições, frete, validade e regras de combinação do vendedor não são considerados.';
 
   @override
   String get helpDataAndPrivacyTitle => 'Dados locais e anúncios';
 
   @override
   String get helpDataAndPrivacyContent =>
-      'Todos os cálculos são feitos localmente no aparelho sem internet. Um banner do AdMob é exibido abaixo.';
+      'Os cálculos são feitos no seu dispositivo. A quantidade desejada e os tamanhos não são salvos nem enviados e são apagados ao fechar o app; apenas o idioma escolhido fica salvo no dispositivo. Um banner de anúncio padrão aparece na parte inferior da tela e precisa de conexão com a internet.';
+
+  @override
+  String get adPrivacyOptions => 'Privacidade dos anúncios';
+
+  @override
+  String get adPrivacyError =>
+      'As opções de privacidade estão indisponíveis. Tente novamente mais tarde.';
 }
 
 /// The translations for Portuguese, as used in Brazil (`pt_BR`).
@@ -301,40 +308,47 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
 
   @override
   String get helpProblemSolvedContent =>
-      'Encontra a melhor combinação de pacotes fixos para atingir uma quantidade alvo, minimizando sobras e o total de pacotes.';
+      'Encontra a combinação de até cinco tamanhos de pacote que atinge pelo menos a quantidade desejada com a menor sobra. Se várias combinações tiverem a mesma sobra, escolhe a com menos pacotes e, depois, a que usa mais pacotes grandes.';
 
   @override
   String get helpHowToUseTitle => 'Como usar';
 
   @override
   String get helpHowToUseContent =>
-      'Digite a quantidade desejada e os tamanhos de pacotes separados por vírgula (ex.: 50, 20, 10) e toque em Buscar combinação.';
+      'Informe a Quantidade desejada e os Tamanhos dos pacotes separados por vírgulas (por exemplo, 6, 10) e toque em Encontrar combinação. Os tamanhos são organizados do maior para o menor e exibidos novamente. Redefinir limpa os dois campos e o resultado.';
 
   @override
   String get helpReadingResultsTitle => 'Leitura dos resultados';
 
   @override
   String get helpReadingResultsContent =>
-      'Mostra a quantidade de cada pacote a pedir, o total de itens, as unidades excedentes e o número total de pacotes.';
+      'Melhor combinação mostra uma linha por tamanho usado, no formato pacotes × tamanho = unidades, começando pelo menor tamanho. Abaixo, Total de unidades é a soma dessas linhas, Quantidade desejada repete sua meta, Sobra é o total menos a meta e Total de pacotes conta todos os pacotes.';
 
   @override
   String get helpExampleTitle => 'Exemplo';
 
   @override
   String get helpExampleContent =>
-      'Meta: 70 unidades | Tamanhos: 25, 10\nResultado: 2x pacote de 25 + 2x pacote de 10 = Exatamente 70 (0 sobra, 4 pacotes).';
+      'Quantidade desejada 26, Tamanhos dos pacotes 6, 10.\nMelhor combinação: 1 × 6 = 6 e 2 × 10 = 20. Total de unidades: 26, Sobra: 0, Total de pacotes: 3. Com uma meta de 25, a mesma combinação aparece com Sobra: 1.';
 
   @override
   String get helpLimitsTitle => 'Validação e limites';
 
   @override
   String get helpLimitsContent =>
-      'Calculadora de otimização inteira. Não considera estoque real do fornecedor, descontos por atacado ou frete.';
+      'A quantidade desejada e cada tamanho de pacote devem ser números inteiros de 1 a 100000. Informe de 1 a 5 tamanhos diferentes, sem entradas vazias entre as vírgulas. Só as quantidades são comparadas: preço, peso, dimensões, estoque, substituições, frete, validade e regras de combinação do vendedor não são considerados.';
 
   @override
   String get helpDataAndPrivacyTitle => 'Dados locais e anúncios';
 
   @override
   String get helpDataAndPrivacyContent =>
-      'Todos os cálculos são feitos localmente no aparelho sem internet. Um banner do AdMob é exibido abaixo.';
+      'Os cálculos são feitos no seu dispositivo. A quantidade desejada e os tamanhos não são salvos nem enviados e são apagados ao fechar o app; apenas o idioma escolhido fica salvo no dispositivo. Um banner de anúncio padrão aparece na parte inferior da tela e precisa de conexão com a internet.';
+
+  @override
+  String get adPrivacyOptions => 'Privacidade dos anúncios';
+
+  @override
+  String get adPrivacyError =>
+      'As opções de privacidade estão indisponíveis. Tente novamente mais tarde.';
 }

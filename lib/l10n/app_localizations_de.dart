@@ -135,40 +135,47 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get helpProblemSolvedContent =>
-      'Ermittelt offline die optimale Kombination fester Packungsgrößen für eine Zielmenge bei minimalem Überhang und minimaler Packungszahl.';
+      'Findet die Mischung aus bis zu fünf Packungsgrößen, die mindestens Ihre Zielmenge mit dem kleinsten Überschuss erreicht. Haben mehrere Mischungen denselben Überschuss, wird die mit den wenigsten Packungen gewählt, danach die mit mehr großen Packungen.';
 
   @override
   String get helpHowToUseTitle => 'Bedienung';
 
   @override
   String get helpHowToUseContent =>
-      'Geben Sie die Zielmenge und Packungsgrößen kommagetrennt ein (z.B. 50, 20, 10) und tippen Sie auf Kombination finden.';
+      'Geben Sie die Zielmenge und die Packungsgrößen durch Kommas getrennt ein (zum Beispiel 6, 10) und tippen Sie auf Mischung finden. Die Größen werden absteigend sortiert und neu angezeigt. Zurücksetzen leert beide Felder und das Ergebnis.';
 
   @override
   String get helpReadingResultsTitle => 'Ergebnisse verstehen';
 
   @override
   String get helpReadingResultsContent =>
-      'Zeigt die Anzahl jeder Packungsgröße, die gelieferte Gesamtmenge, überzählige Einheiten und die Gesamtzahl der Pakete.';
+      'Beste Mischung zeigt pro verwendeter Größe eine Zeile im Format Packungen × Größe = Einheiten, beginnend mit der kleinsten Größe. Darunter ist Gesamteinheiten die Summe dieser Zeilen, Zielmenge Ihr Ziel, Überschuss die Gesamteinheiten minus Ziel und Packungen gesamt die Anzahl aller Packungen.';
 
   @override
   String get helpExampleTitle => 'Beispiel';
 
   @override
   String get helpExampleContent =>
-      'Ziel: 70 Stück | Größen: 25, 10\nErgebnis: 2x 25er + 2x 10er = Exakt 70 Stück (0 Überhang, 4 Packungen gesamt).';
+      'Zielmenge 26, Packungsgrößen 6, 10.\nBeste Mischung: 1 × 6 = 6 und 2 × 10 = 20. Gesamteinheiten: 26, Überschuss: 0, Packungen gesamt: 3. Bei einem Ziel von 25 erscheint dieselbe Mischung mit Überschuss: 1.';
 
   @override
   String get helpLimitsTitle => 'Validierung & Grenzen';
 
   @override
   String get helpLimitsContent =>
-      'Reines mathematisches Optimierungstool. Berücksichtigt weder Lieferantenbestände noch Mengenrabatte oder Versandkosten.';
+      'Die Zielmenge und jede Packungsgröße müssen ganze Zahlen von 1 bis 100000 sein. Geben Sie 1 bis 5 verschiedene Größen ohne leere Einträge zwischen Kommas ein. Verglichen werden nur Mengen: Preis, Gewicht, Abmessungen, Bestand, Ersatzartikel, Versand, Ablaufdatum und Mischregeln des Verkäufers bleiben unberücksichtigt.';
 
   @override
   String get helpDataAndPrivacyTitle => 'Lokale Daten & Werbung';
 
   @override
   String get helpDataAndPrivacyContent =>
-      'Alle Berechnungen laufen lokal auf dem Gerät ohne Internetkommunikation. Unten wird ein AdMob-Banner angezeigt.';
+      'Die Berechnung erfolgt auf Ihrem Gerät. Zielmenge und Packungsgrößen werden weder gespeichert noch gesendet und beim Schließen der App verworfen; nur die gewählte Sprache wird auf dem Gerät gespeichert. Unten auf dem Bildschirm erscheint ein Standard-Werbebanner, das eine Internetverbindung benötigt.';
+
+  @override
+  String get adPrivacyOptions => 'Datenschutz für Werbung';
+
+  @override
+  String get adPrivacyError =>
+      'Datenschutzoptionen sind nicht verfügbar. Bitte später erneut versuchen.';
 }

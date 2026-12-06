@@ -244,5 +244,20 @@ void main() {
     );
     expect(find.text('إجمالي الوحدات: 26'), findsOneWidget);
     expect(tester.takeException(), isNull);
+
+    for (final key in ['target-input', 'pack-sizes-input']) {
+      final field = tester.widget<TextField>(find.byKey(ValueKey(key)));
+      expect(field.textDirection, TextDirection.ltr, reason: key);
+      expect(field.textAlign, TextAlign.right, reason: key);
+    }
+    for (final size in [6, 10]) {
+      final line = tester.widget<Text>(find.byKey(ValueKey('mix-line-$size')));
+      expect(line.textDirection, TextDirection.ltr);
+      expect(line.textAlign, TextAlign.right);
+    }
+    expect(
+      tester.widget<Text>(find.byKey(const ValueKey('mix-line-6'))).data,
+      '1 × 6 = 6',
+    );
   });
 }

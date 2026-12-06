@@ -130,40 +130,47 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get helpProblemSolvedContent =>
-      'Finds the optimal combination of fixed pack sizes to satisfy a target quantity, minimizing surplus first, then minimizing total pack count offline.';
+      'Finds the mix of up to five pack sizes that reaches at least your target quantity with the smallest surplus. If several mixes have the same surplus, it picks the one with the fewest packs, then the one that uses more of the larger packs.';
 
   @override
   String get helpHowToUseTitle => 'How to Use';
 
   @override
   String get helpHowToUseContent =>
-      'Enter the required target quantity and comma-separated available pack sizes (e.g. 50, 20, 10), then tap Find best mix.';
+      'Enter a Target quantity and your Pack sizes separated by commas (for example 6, 10), then tap Find mix. The pack sizes are tidied and re-shown from largest to smallest. Reset clears both fields and the result.';
 
   @override
   String get helpReadingResultsTitle => 'Reading Results';
 
   @override
   String get helpReadingResultsContent =>
-      'Shows the exact count of each pack size to order, the total items delivered, surplus leftover items, and total number of packages.';
+      'Best mix shows one line per pack size used, as packs × pack size = units, starting with the smallest size. Below it, Total units is the sum of those lines, Target quantity repeats your target, Surplus is total units minus the target, and Total packs counts every pack.';
 
   @override
   String get helpExampleTitle => 'Example';
 
   @override
   String get helpExampleContent =>
-      'Target: 70 units | Sizes: 25, 10\nResult: 2x pack of 25 + 2x pack of 10 = Exactly 70 units (0 surplus, 4 packs total).';
+      'Target quantity 26, Pack sizes 6, 10.\nBest mix: 1 × 6 = 6 and 2 × 10 = 20. Total units: 26, Surplus: 0, Total packs: 3. With a target of 25, the same mix is shown with Surplus: 1.';
 
   @override
   String get helpLimitsTitle => 'Validation & Limitations';
 
   @override
   String get helpLimitsContent =>
-      'Integer optimization calculator only. Does not factor in supplier stock availability, minimum order values, discounts, or delivery fees.';
+      'The target and each pack size must be a whole number from 1 to 100000. Enter 1 to 5 different pack sizes with no empty entries between commas. Only quantities are compared: price, weight, dimensions, stock, substitutions, shipping, expiry and seller mixing rules are not considered.';
 
   @override
   String get helpDataAndPrivacyTitle => 'Local Data & Ads';
 
   @override
   String get helpDataAndPrivacyContent =>
-      'All calculations run strictly on-device without internet communication. A standard AdMob banner is displayed at the bottom.';
+      'Calculations run on your device. Your target and pack sizes are not saved or sent and are cleared when you close the app; only your language choice is stored on the device. A standard banner ad appears at the bottom of the screen and needs an internet connection.';
+
+  @override
+  String get adPrivacyOptions => 'Ad privacy options';
+
+  @override
+  String get adPrivacyError =>
+      'Privacy options are unavailable. Please try again later.';
 }

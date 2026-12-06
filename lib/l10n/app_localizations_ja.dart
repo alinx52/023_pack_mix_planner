@@ -128,40 +128,46 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get helpProblemSolvedContent =>
-      '決められた入り数のパッケージ（10個入り、25個入りなど）を組み合わせて目標数量を満たす際、余りを最小化し、次に箱数を最小化する最適組合せを計算します。';
+      '最大5種類のパックサイズを組み合わせ、目標数量以上で余りが最も少ない組み合わせを求めます。余りが同じ組み合わせが複数ある場合は、パック数が最も少ないもの、次に大きいパックを多く使うものを選びます。';
 
   @override
   String get helpHowToUseTitle => '使用方法';
 
   @override
   String get helpHowToUseContent =>
-      '必要な目標数量と、購入可能なパッケージ入り数（カンマ区切り、例: 50, 20, 10）を入力し、「最適組合せを検索」をタップします。';
+      '目標数量と、半角カンマ(,)で区切ったパックサイズ（例：6, 10）を入力し、「組み合わせを探す」をタップします。パックサイズは大きい順に整えて表示し直されます。「リセット」で両方の入力と結果が消えます。';
 
   @override
   String get helpReadingResultsTitle => '結果の見方';
 
   @override
   String get helpReadingResultsContent =>
-      '各パッケージの必要箱数、合計数量、余剰数量、および購入する総パッケージ数がわかりやすく表示されます。';
+      '「最適な組み合わせ」には、使うパックサイズごとに「パック数 × パックサイズ = 数量」の行が小さいサイズから表示されます。その下の合計数量は各行の合計、目標数量は入力した目標、余りは合計数量から目標を引いた値、合計パック数はすべてのパックの数です。';
 
   @override
   String get helpExampleTitle => '具体例';
 
   @override
   String get helpExampleContent =>
-      '目標: 70個 | パッケージ: 25, 10\n結果: 25個入り 2箱 + 10個入り 2箱 = ぴったり70個 (余剰 0個、合計 4箱)。';
+      '目標数量 26、パックサイズ 6, 10。\n最適な組み合わせ：1 × 6 = 6、2 × 10 = 20。合計数量：26、余り：0、合計パック数：3。目標が25の場合は、同じ組み合わせが 余り：1 で表示されます。';
 
   @override
   String get helpLimitsTitle => '検証と制限事項';
 
   @override
   String get helpLimitsContent =>
-      '整数最適化に基づく計算ツールです。販売店の実際の在庫状況、まとめ買い割引価格、送料や最小注文条件を保証するものではありません。';
+      '目標数量と各パックサイズは1～100000の整数で入力してください。異なるパックサイズを1～5個入力し、カンマの間を空欄にしないでください。比べるのは数量だけで、価格、重さ、寸法、在庫、代替品、配送、使用期限、販売者の組み合わせルールは考慮しません。';
 
   @override
   String get helpDataAndPrivacyTitle => 'ローカルデータと広告';
 
   @override
   String get helpDataAndPrivacyContent =>
-      'すべての計算は外部通信なしで端末内でのみ処理されます。画面下部に標準AdMobバ너が表示されます。';
+      '計算は端末上で行われます。目標数量とパックサイズは保存も送信もされず、アプリを閉じると消えます。端末に保存されるのは選択した言語だけです。画面下部に標準バナー広告が表示され、広告の読み込みにはインターネット接続が必要です。';
+
+  @override
+  String get adPrivacyOptions => '広告のプライバシー設定';
+
+  @override
+  String get adPrivacyError => 'プライバシー設定を開けません。後でもう一度お試しください。';
 }

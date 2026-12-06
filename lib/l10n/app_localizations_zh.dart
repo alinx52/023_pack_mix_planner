@@ -127,42 +127,48 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get helpProblemSolvedContent =>
-      '离线计算满足目标需求数量时的固定包装规格组合，优先将多余超额数量降至最低，其次将总包装件数降至最少。';
+      '将最多 5 种包装规格组合起来，找出总数不少于目标数量且余量最少的组合。若多个组合余量相同，优先选包装总数最少的，其次选用更多大规格包装的。';
 
   @override
   String get helpHowToUseTitle => '使用方法';
 
   @override
   String get helpHowToUseContent =>
-      '输入目标所需数量以及用逗号分隔的可选包装规格（如 50, 20, 10），然后点击“查找最佳组合”。';
+      '输入目标数量，并用英文逗号（,）分隔输入包装规格（例如：6, 10），然后点按“查找组合”。包装规格会按从大到小整理后重新显示。“重置”会清空两个输入框和结果。';
 
   @override
   String get helpReadingResultsTitle => '查看结果';
 
   @override
   String get helpReadingResultsContent =>
-      '显示每种包装规格需采购的件数、最终交付的总数量、超额多余数量以及总包装盒数。';
+      '“最佳组合”为每种用到的规格显示一行“包数 × 规格 = 数量”，从小规格开始。下方的总数量是各行之和，目标数量是您输入的目标，余量是总数量减去目标，包装总数是所有包装的数量。';
 
   @override
   String get helpExampleTitle => '示例';
 
   @override
   String get helpExampleContent =>
-      '目标: 70件 | 可选规格: 25, 10\n结果: 2盒25件装 + 2盒10件装 = 正好70件 (超额 0件，共 4盒)。';
+      '目标数量 26，包装规格 6, 10。\n最佳组合：1 × 6 = 6，2 × 10 = 20。总数量：26，余量：0，包装总数：3。若目标为 25，会显示同一组合，余量：1。';
 
   @override
   String get helpLimitsTitle => '验证与限制';
 
   @override
   String get helpLimitsContent =>
-      '整数规划数学算法工具。不考虑供应商实际即时库存、批量折扣价格、起订量限制或运费等商业变数。';
+      '目标数量和每个包装规格都必须是 1 到 100000 的整数。请输入 1 至 5 个不同规格，逗号之间不能留空。只比较数量，不考虑价格、重量、尺寸、库存、替代品、运输、保质期或卖家的混搭规则。';
 
   @override
   String get helpDataAndPrivacyTitle => '本地数据与广告';
 
   @override
   String get helpDataAndPrivacyContent =>
-      '所有计算均在本地离线执行，无网络数据上传。屏幕下方展示标准Google AdMob横幅广告。';
+      '计算在设备上完成。目标数量和包装规格不会被保存或发送，关闭应用后即清除；设备上只保存您选择的语言。屏幕底部会显示标准横幅广告，加载广告需要联网。';
+
+  @override
+  String get adPrivacyOptions => '广告隐私选项';
+
+  @override
+  String get adPrivacyError => '暂时无法打开隐私选项，请稍后重试。';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hans`).
@@ -287,42 +293,48 @@ class AppLocalizationsZhHans extends AppLocalizationsZh {
 
   @override
   String get helpProblemSolvedContent =>
-      '离线计算满足目标需求数量时的固定包装规格组合，优先将多余超额数量降至最低，其次将总包装件数降至最少。';
+      '将最多 5 种包装规格组合起来，找出总数不少于目标数量且余量最少的组合。若多个组合余量相同，优先选包装总数最少的，其次选用更多大规格包装的。';
 
   @override
   String get helpHowToUseTitle => '使用方法';
 
   @override
   String get helpHowToUseContent =>
-      '输入目标所需数量以及用逗号分隔的可选包装规格（如 50, 20, 10），然后点击“查找最佳组合”。';
+      '输入目标数量，并用英文逗号（,）分隔输入包装规格（例如：6, 10），然后点按“查找组合”。包装规格会按从大到小整理后重新显示。“重置”会清空两个输入框和结果。';
 
   @override
   String get helpReadingResultsTitle => '查看结果';
 
   @override
   String get helpReadingResultsContent =>
-      '显示每种包装规格需采购的件数、最终交付的总数量、超额多余数量以及总包装盒数。';
+      '“最佳组合”为每种用到的规格显示一行“包数 × 规格 = 数量”，从小规格开始。下方的总数量是各行之和，目标数量是您输入的目标，余量是总数量减去目标，包装总数是所有包装的数量。';
 
   @override
   String get helpExampleTitle => '示例';
 
   @override
   String get helpExampleContent =>
-      '目标: 70件 | 可选规格: 25, 10\n结果: 2盒25件装 + 2盒10件装 = 正好70件 (超额 0件，共 4盒)。';
+      '目标数量 26，包装规格 6, 10。\n最佳组合：1 × 6 = 6，2 × 10 = 20。总数量：26，余量：0，包装总数：3。若目标为 25，会显示同一组合，余量：1。';
 
   @override
   String get helpLimitsTitle => '验证与限制';
 
   @override
   String get helpLimitsContent =>
-      '整数规划数学算法工具。不考虑供应商实际即时库存、批量折扣价格、起订量限制或运费等商业变数。';
+      '目标数量和每个包装规格都必须是 1 到 100000 的整数。请输入 1 至 5 个不同规格，逗号之间不能留空。只比较数量，不考虑价格、重量、尺寸、库存、替代品、运输、保质期或卖家的混搭规则。';
 
   @override
   String get helpDataAndPrivacyTitle => '本地数据与广告';
 
   @override
   String get helpDataAndPrivacyContent =>
-      '所有计算均在本地离线执行，无网络数据上传。屏幕下方展示标准Google AdMob横幅广告。';
+      '计算在设备上完成。目标数量和包装规格不会被保存或发送，关闭应用后即清除；设备上只保存您选择的语言。屏幕底部会显示标准横幅广告，加载广告需要联网。';
+
+  @override
+  String get adPrivacyOptions => '广告隐私选项';
+
+  @override
+  String get adPrivacyError => '暂时无法打开隐私选项，请稍后重试。';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hant`).
@@ -447,39 +459,46 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get helpProblemSolvedContent =>
-      '離線計算滿足目標數量時的固定包裝規格組合，優先將超量多買的數額降至最低，其次將總包裝件數最小化。';
+      '將最多 5 種包裝規格組合起來，找出總數不少於目標數量且餘量最少的組合。若多個組合餘量相同，優先選包裝總數最少的，其次選用較多大規格包裝的。';
 
   @override
   String get helpHowToUseTitle => '使用方法';
 
   @override
   String get helpHowToUseContent =>
-      '輸入目標需求數量以及以逗號分隔的可選包裝規格（如 50, 20, 10），接著點擊「尋找最佳組合」。';
+      '輸入目標數量，並以半形逗號（,）分隔輸入包裝規格（例如：6, 10），再點按「尋找組合」。包裝規格會依由大到小整理後重新顯示。「重設」會清除兩個輸入框和結果。';
 
   @override
   String get helpReadingResultsTitle => '查看結果';
 
   @override
   String get helpReadingResultsContent =>
-      '清楚列出各包裝規格需採購的件數、總供應數量、超額多出數量及採購的總包裝件數。';
+      '「最佳組合」為每種用到的規格顯示一行「包數 × 規格 = 數量」，從小規格開始。下方的總數量是各行總和，目標數量是您輸入的目標，餘量是總數量減去目標，包裝總數是所有包裝的數量。';
 
   @override
   String get helpExampleTitle => '範例';
 
   @override
   String get helpExampleContent =>
-      '目標: 70件 | 可選規格: 25, 10\n結果: 2盒25件裝 + 2盒10件裝 = 正好70件 (超額 0件，共 4盒)。';
+      '目標數量 26，包裝規格 6, 10。\n最佳組合：1 × 6 = 6，2 × 10 = 20。總數量：26，餘量：0，包裝總數：3。若目標為 25，會顯示同一組合，餘量：1。';
 
   @override
   String get helpLimitsTitle => '驗證與限制';
 
   @override
-  String get helpLimitsContent => '整數規劃數學演算工具。不考慮廠商即時庫存量、批量採購折扣、最低訂購限制或物流費用。';
+  String get helpLimitsContent =>
+      '目標數量和每個包裝規格都必須是 1 到 100000 的整數。請輸入 1 至 5 個不同規格，逗號之間不可留空。只比較數量，不考慮價格、重量、尺寸、庫存、替代品、運送、保存期限或賣家的混搭規則。';
 
   @override
   String get helpDataAndPrivacyTitle => '本機資料與廣告';
 
   @override
   String get helpDataAndPrivacyContent =>
-      '所有計算均在裝置本機離線執行，無網路傳輸。螢幕下方顯示標準Google AdMob橫幅廣告。';
+      '計算在裝置上完成。目標數量和包裝規格不會被儲存或傳送，關閉應用程式後即清除；裝置上只儲存您選擇的語言。畫面底部會顯示標準橫幅廣告，載入廣告需要網路連線。';
+
+  @override
+  String get adPrivacyOptions => '廣告隱私選項';
+
+  @override
+  String get adPrivacyError => '暫時無法開啟隱私選項，請稍後再試。';
 }

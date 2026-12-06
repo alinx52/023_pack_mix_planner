@@ -134,40 +134,47 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get helpProblemSolvedContent =>
-      'Trouve la combinaison optimale de formats de paquets fixes pour une quantité cible, en minimisant le surplus puis le nombre de paquets.';
+      'Trouve la combinaison d’au plus cinq tailles de lots qui atteint au moins votre quantité cible avec le plus petit excédent. Si plusieurs combinaisons ont le même excédent, l’app retient celle qui compte le moins de lots, puis celle qui utilise le plus de grands lots.';
 
   @override
   String get helpHowToUseTitle => 'Mode d\'emploi';
 
   @override
   String get helpHowToUseContent =>
-      'Entrez la quantité requise et les tailles de paquets séparées par des virgules (ex. 50, 20, 10), puis appuyez sur Trouver.';
+      'Saisissez la Quantité cible et les Tailles des lots séparées par des virgules (par exemple 6, 10), puis touchez Trouver la combinaison. Les tailles sont triées de la plus grande à la plus petite puis réaffichées. Réinitialiser efface les deux champs et le résultat.';
 
   @override
   String get helpReadingResultsTitle => 'Lecture des résultats';
 
   @override
   String get helpReadingResultsContent =>
-      'Affiche le nombre de paquets par format, la quantité totale fournie, le surplus d\'unités et le total de colis.';
+      'Meilleure combinaison affiche une ligne par taille utilisée, sous la forme lots × taille = unités, en commençant par la plus petite taille. En dessous, Unités totales est la somme de ces lignes, Quantité cible reprend votre cible, Excédent correspond au total moins la cible et Nombre total de lots compte tous les lots.';
 
   @override
   String get helpExampleTitle => 'Exemple';
 
   @override
   String get helpExampleContent =>
-      'Cible : 70 unités | Formats : 25, 10\nRésultat : 2x paquets de 25 + 2x paquets de 10 = Exactement 70 (0 surplus, 4 paquets au total).';
+      'Quantité cible 26, Tailles des lots 6, 10.\nMeilleure combinaison : 1 × 6 = 6 et 2 × 10 = 20. Unités totales : 26, Excédent : 0, Nombre total de lots : 3. Avec une cible de 25, la même combinaison s’affiche avec Excédent : 1.';
 
   @override
   String get helpLimitsTitle => 'Validations et limites';
 
   @override
   String get helpLimitsContent =>
-      'Calculateur d\'optimisation en nombres entiers. Ne tient pas compte des stocks réels, remises commerciales ou frais de port.';
+      'La quantité cible et chaque taille de lot doivent être des nombres entiers de 1 à 100000. Saisissez 1 à 5 tailles différentes, sans entrée vide entre les virgules. Seules les quantités sont comparées : prix, poids, dimensions, stock, substitutions, livraison, péremption et règles de mélange du vendeur ne sont pas pris en compte.';
 
   @override
   String get helpDataAndPrivacyTitle => 'Données locales et publicités';
 
   @override
   String get helpDataAndPrivacyContent =>
-      'Tous les calculs sont effectués localement sans internet. Une bannière AdMob standard est affichée en bas.';
+      'Les calculs sont effectués sur votre appareil. La quantité cible et les tailles ne sont ni enregistrées ni envoyées et disparaissent à la fermeture de l’app ; seule la langue choisie est stockée sur l’appareil. Une bannière publicitaire standard s’affiche en bas de l’écran et nécessite une connexion Internet.';
+
+  @override
+  String get adPrivacyOptions => 'Confidentialité des publicités';
+
+  @override
+  String get adPrivacyError =>
+      'Les options de confidentialité sont indisponibles. Réessayez plus tard.';
 }
