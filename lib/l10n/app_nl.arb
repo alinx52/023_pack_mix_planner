@@ -44,7 +44,7 @@
   "helpLimitsTitle": "Validatie & Beperkingen",
   "helpLimitsContent": "De doelhoeveelheid en elke verpakkingsgrootte moeten gehele getallen van 1 tot 100000 zijn. Vul 1 tot 5 verschillende groottes in, zonder lege items tussen komma’s. Alleen hoeveelheden worden vergeleken: prijs, gewicht, afmetingen, voorraad, vervangingen, verzending, houdbaarheid en mengregels van de verkoper tellen niet mee.",
   "helpDataAndPrivacyTitle": "Lokale gegevens & Advertenties",
-  "helpDataAndPrivacyContent": "Berekeningen gebeuren op je apparaat. Doelhoeveelheid en groottes worden niet opgeslagen of verzonden en verdwijnen als je de app sluit; alleen je taalkeuze wordt op het apparaat bewaard. Onderaan het scherm staat een standaard banneradvertentie die een internetverbinding nodig heeft.",
+  "helpDataAndPrivacyContent": "Berekeningen gebeuren op je apparaat. Doelhoeveelheid en groottes worden niet opgeslagen of verzonden en verdwijnen als je de app sluit; alleen je gekozen taal en weergave worden op het apparaat bewaard. Onderaan het scherm staat een standaard banneradvertentie die een internetverbinding nodig heeft.",
   "adPrivacyOptions": "Privacyopties voor advertenties",
   "adPrivacyError": "De privacyopties zijn niet beschikbaar. Probeer het later opnieuw."
 }

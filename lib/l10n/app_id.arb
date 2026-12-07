@@ -44,7 +44,7 @@
   "helpLimitsTitle": "Validasi & Batasan",
   "helpLimitsContent": "Jumlah target dan setiap ukuran kemasan harus berupa bilangan bulat dari 1 sampai 100000. Masukkan 1–5 ukuran yang berbeda tanpa entri kosong di antara koma. Hanya jumlah yang dibandingkan: harga, berat, dimensi, stok, pengganti, pengiriman, masa kedaluwarsa, dan aturan pencampuran penjual tidak diperhitungkan.",
   "helpDataAndPrivacyTitle": "Data Lokal & Iklan",
-  "helpDataAndPrivacyContent": "Perhitungan dilakukan di perangkat Anda. Jumlah target dan ukuran kemasan tidak disimpan atau dikirim dan hilang saat aplikasi ditutup; hanya pilihan bahasa yang disimpan di perangkat. Iklan banner standar tampil di bagian bawah layar dan memerlukan koneksi internet.",
+  "helpDataAndPrivacyContent": "Perhitungan dilakukan di perangkat Anda. Jumlah target dan ukuran kemasan tidak disimpan atau dikirim dan hilang saat aplikasi ditutup; hanya pilihan bahasa dan tampilan yang disimpan di perangkat. Iklan banner standar tampil di bagian bawah layar dan memerlukan koneksi internet.",
   "adPrivacyOptions": "Opsi privasi iklan",
   "adPrivacyError": "Opsi privasi tidak tersedia. Coba lagi nanti."
 }

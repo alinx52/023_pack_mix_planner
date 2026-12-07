@@ -169,7 +169,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get helpDataAndPrivacyContent =>
-      'Les calculs sont effectués sur votre appareil. La quantité cible et les tailles ne sont ni enregistrées ni envoyées et disparaissent à la fermeture de l’app ; seule la langue choisie est stockée sur l’appareil. Une bannière publicitaire standard s’affiche en bas de l’écran et nécessite une connexion Internet.';
+      'Les calculs sont effectués sur votre appareil. La quantité cible et les tailles ne sont ni enregistrées ni envoyées et disparaissent à la fermeture de l’app ; seules la langue et l’apparence choisies sont stockées sur l’appareil. Une bannière publicitaire standard s’affiche en bas de l’écran et nécessite une connexion Internet.';
 
   @override
   String get adPrivacyOptions => 'Confidentialité des publicités';

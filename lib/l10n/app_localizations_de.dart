@@ -170,7 +170,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get helpDataAndPrivacyContent =>
-      'Die Berechnung erfolgt auf Ihrem Gerät. Zielmenge und Packungsgrößen werden weder gespeichert noch gesendet und beim Schließen der App verworfen; nur die gewählte Sprache wird auf dem Gerät gespeichert. Unten auf dem Bildschirm erscheint ein Standard-Werbebanner, das eine Internetverbindung benötigt.';
+      'Die Berechnung erfolgt auf Ihrem Gerät. Zielmenge und Packungsgrößen werden weder gespeichert noch gesendet und beim Schließen der App verworfen; nur die gewählte Sprache und Darstellung werden auf dem Gerät gespeichert. Unten auf dem Bildschirm erscheint ein Standard-Werbebanner, das eine Internetverbindung benötigt.';
 
   @override
   String get adPrivacyOptions => 'Datenschutz für Werbung';

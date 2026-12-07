@@ -44,7 +44,7 @@
   "helpLimitsTitle": "Xác thực & Giới hạn",
   "helpLimitsContent": "Số lượng mục tiêu và mỗi kích cỡ gói phải là số nguyên từ 1 đến 100000. Nhập 1–5 kích cỡ khác nhau, không để trống giữa các dấu phẩy. Ứng dụng chỉ so sánh số lượng: không tính giá, trọng lượng, kích thước, tồn kho, hàng thay thế, vận chuyển, hạn dùng hay quy định kết hợp của người bán.",
   "helpDataAndPrivacyTitle": "Dữ liệu cục bộ & Quảng cáo",
-  "helpDataAndPrivacyContent": "Việc tính toán diễn ra trên thiết bị của bạn. Số lượng mục tiêu và kích cỡ gói không được lưu hay gửi đi và sẽ mất khi đóng ứng dụng; chỉ ngôn ngữ bạn chọn được lưu trên thiết bị. Một quảng cáo biểu ngữ tiêu chuẩn hiển thị ở cuối màn hình và cần kết nối internet.",
+  "helpDataAndPrivacyContent": "Việc tính toán diễn ra trên thiết bị của bạn. Số lượng mục tiêu và kích cỡ gói không được lưu hay gửi đi và sẽ mất khi đóng ứng dụng; chỉ ngôn ngữ và giao diện bạn chọn được lưu trên thiết bị. Một quảng cáo biểu ngữ tiêu chuẩn hiển thị ở cuối màn hình và cần kết nối internet.",
   "adPrivacyOptions": "Tùy chọn quyền riêng tư quảng cáo",
   "adPrivacyError": "Tùy chọn quyền riêng tư hiện không khả dụng. Vui lòng thử lại sau."
 }

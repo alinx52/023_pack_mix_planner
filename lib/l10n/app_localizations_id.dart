@@ -166,7 +166,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get helpDataAndPrivacyContent =>
-      'Perhitungan dilakukan di perangkat Anda. Jumlah target dan ukuran kemasan tidak disimpan atau dikirim dan hilang saat aplikasi ditutup; hanya pilihan bahasa yang disimpan di perangkat. Iklan banner standar tampil di bagian bawah layar dan memerlukan koneksi internet.';
+      'Perhitungan dilakukan di perangkat Anda. Jumlah target dan ukuran kemasan tidak disimpan atau dikirim dan hilang saat aplikasi ditutup; hanya pilihan bahasa dan tampilan yang disimpan di perangkat. Iklan banner standar tampil di bagian bawah layar dan memerlukan koneksi internet.';
 
   @override
   String get adPrivacyOptions => 'Opsi privasi iklan';

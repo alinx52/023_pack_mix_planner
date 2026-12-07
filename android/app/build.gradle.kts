@@ -10,6 +10,8 @@ plugins {
 
 
 
+
+
 // app_factory admob: begin
 val factoryAdMobProperties = Properties()
 val factoryAdMobPropertiesFile = rootProject.file("admob.properties")
@@ -69,6 +71,8 @@ android {
 
     
 
+    
+
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
         applicationId = "com.alinxs.apps.pack_mix_planner"
         // You can update the following values to match your application needs.
@@ -85,6 +89,8 @@ android {
         versionCode = flutter.versionCode
         versionName = flutter.versionName
     }
+
+    
 
     
 
@@ -130,6 +136,9 @@ flutter {
 }
 
 // app_factory workmanager: begin
+// Not app background work: Google Mobile Ads (play-services-ads-api) already depends on
+// androidx.work:work-runtime 2.7.0. This only raises that transitive library to a release
+// that supports current Android versions; the app itself schedules no WorkManager jobs.
 dependencies {
     implementation("androidx.work:work-runtime:2.11.2")
 }

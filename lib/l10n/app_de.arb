@@ -44,7 +44,7 @@
   "helpLimitsTitle": "Validierung & Grenzen",
   "helpLimitsContent": "Die Zielmenge und jede Packungsgröße müssen ganze Zahlen von 1 bis 100000 sein. Geben Sie 1 bis 5 verschiedene Größen ohne leere Einträge zwischen Kommas ein. Verglichen werden nur Mengen: Preis, Gewicht, Abmessungen, Bestand, Ersatzartikel, Versand, Ablaufdatum und Mischregeln des Verkäufers bleiben unberücksichtigt.",
   "helpDataAndPrivacyTitle": "Lokale Daten & Werbung",
-  "helpDataAndPrivacyContent": "Die Berechnung erfolgt auf Ihrem Gerät. Zielmenge und Packungsgrößen werden weder gespeichert noch gesendet und beim Schließen der App verworfen; nur die gewählte Sprache wird auf dem Gerät gespeichert. Unten auf dem Bildschirm erscheint ein Standard-Werbebanner, das eine Internetverbindung benötigt.",
+  "helpDataAndPrivacyContent": "Die Berechnung erfolgt auf Ihrem Gerät. Zielmenge und Packungsgrößen werden weder gespeichert noch gesendet und beim Schließen der App verworfen; nur die gewählte Sprache und Darstellung werden auf dem Gerät gespeichert. Unten auf dem Bildschirm erscheint ein Standard-Werbebanner, das eine Internetverbindung benötigt.",
   "adPrivacyOptions": "Datenschutz für Werbung",
   "adPrivacyError": "Datenschutzoptionen sind nicht verfügbar. Bitte später erneut versuchen."
 }
