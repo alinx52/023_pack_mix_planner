@@ -162,13 +162,25 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get helpDataAndPrivacyContent =>
-      '计算在设备上完成。目标数量和包装规格不会被保存或发送，关闭应用后即清除；设备上只保存您选择的语言和外观。屏幕底部会显示标准横幅广告，加载广告需要联网。';
+      '计算在设备上完成，不会向服务器发送任何内容。您最近输入的目标数量、包装规格和结果会保存在此设备上，并在下次打开应用时恢复；点击重置即可删除。您选择的语言和外观也会保存在设备上。屏幕底部会显示标准横幅广告，加载广告需要联网。';
 
   @override
   String get adPrivacyOptions => '广告隐私选项';
 
   @override
   String get adPrivacyError => '暂时无法打开隐私选项，请稍后重试。';
+
+  @override
+  String get copyResultTooltip => '复制结果';
+
+  @override
+  String get shareResultTooltip => '分享结果';
+
+  @override
+  String get resultCopied => '结果已复制';
+
+  @override
+  String get tryExample => '试用示例';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hans`).
@@ -328,13 +340,25 @@ class AppLocalizationsZhHans extends AppLocalizationsZh {
 
   @override
   String get helpDataAndPrivacyContent =>
-      '计算在设备上完成。目标数量和包装规格不会被保存或发送，关闭应用后即清除；设备上只保存您选择的语言和外观。屏幕底部会显示标准横幅广告，加载广告需要联网。';
+      '计算在设备上完成，不会向服务器发送任何内容。您最近输入的目标数量、包装规格和结果会保存在此设备上，并在下次打开应用时恢复；点击重置即可删除。您选择的语言和外观也会保存在设备上。屏幕底部会显示标准横幅广告，加载广告需要联网。';
 
   @override
   String get adPrivacyOptions => '广告隐私选项';
 
   @override
   String get adPrivacyError => '暂时无法打开隐私选项，请稍后重试。';
+
+  @override
+  String get copyResultTooltip => '复制结果';
+
+  @override
+  String get shareResultTooltip => '分享结果';
+
+  @override
+  String get resultCopied => '结果已复制';
+
+  @override
+  String get tryExample => '试用示例';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hant`).
@@ -494,11 +518,23 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get helpDataAndPrivacyContent =>
-      '計算在裝置上完成。目標數量和包裝規格不會被儲存或傳送，關閉應用程式後即清除；裝置上只儲存您選擇的語言和外觀。畫面底部會顯示標準橫幅廣告，載入廣告需要網路連線。';
+      '計算在裝置上完成，不會向伺服器傳送任何內容。您最近輸入的目標數量、包裝規格和結果會儲存在此裝置上，並在下次開啟應用程式時還原；點選重設即可刪除。您選擇的語言和外觀也會儲存在裝置上。畫面底部會顯示標準橫幅廣告，載入廣告需要網路連線。';
 
   @override
   String get adPrivacyOptions => '廣告隱私選項';
 
   @override
   String get adPrivacyError => '暫時無法開啟隱私選項，請稍後再試。';
+
+  @override
+  String get copyResultTooltip => '複製結果';
+
+  @override
+  String get shareResultTooltip => '分享結果';
+
+  @override
+  String get resultCopied => '已複製結果';
+
+  @override
+  String get tryExample => '試用範例';
 }

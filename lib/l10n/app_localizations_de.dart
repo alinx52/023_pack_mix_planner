@@ -170,7 +170,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get helpDataAndPrivacyContent =>
-      'Die Berechnung erfolgt auf Ihrem Gerät. Zielmenge und Packungsgrößen werden weder gespeichert noch gesendet und beim Schließen der App verworfen; nur die gewählte Sprache und Darstellung werden auf dem Gerät gespeichert. Unten auf dem Bildschirm erscheint ein Standard-Werbebanner, das eine Internetverbindung benötigt.';
+      'Die Berechnung erfolgt auf Ihrem Gerät, nichts wird an einen Server gesendet. Die zuletzt eingegebene Zielmenge, die Packungsgrößen und das Ergebnis werden auf diesem Gerät gespeichert und beim nächsten Öffnen der App wiederhergestellt; Zurücksetzen löscht sie. Die gewählte Sprache und Darstellung werden ebenfalls auf dem Gerät gespeichert. Unten auf dem Bildschirm erscheint ein Standard-Werbebanner, das eine Internetverbindung benötigt.';
 
   @override
   String get adPrivacyOptions => 'Datenschutz für Werbung';
@@ -178,4 +178,16 @@ class AppLocalizationsDe extends AppLocalizations {
   @override
   String get adPrivacyError =>
       'Datenschutzoptionen sind nicht verfügbar. Bitte später erneut versuchen.';
+
+  @override
+  String get copyResultTooltip => 'Ergebnis kopieren';
+
+  @override
+  String get shareResultTooltip => 'Ergebnis teilen';
+
+  @override
+  String get resultCopied => 'Ergebnis kopiert';
+
+  @override
+  String get tryExample => 'Beispiel testen';
 }

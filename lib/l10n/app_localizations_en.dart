@@ -165,7 +165,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get helpDataAndPrivacyContent =>
-      'Calculations run on your device. Your target and pack sizes are not saved or sent and are cleared when you close the app; only your language and appearance choices are stored on the device. A standard banner ad appears at the bottom of the screen and needs an internet connection.';
+      'Calculations run on your device and nothing is sent to a server. Your latest target, pack sizes and result are saved on this device and restored the next time you open the app; Reset removes them. Your language and appearance choices are also stored on the device. A standard banner ad appears at the bottom of the screen and needs an internet connection.';
 
   @override
   String get adPrivacyOptions => 'Ad privacy options';
@@ -173,4 +173,16 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get adPrivacyError =>
       'Privacy options are unavailable. Please try again later.';
+
+  @override
+  String get copyResultTooltip => 'Copy result';
+
+  @override
+  String get shareResultTooltip => 'Share result';
+
+  @override
+  String get resultCopied => 'Result copied';
+
+  @override
+  String get tryExample => 'Try example';
 }

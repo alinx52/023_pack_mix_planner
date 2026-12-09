@@ -169,7 +169,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get helpDataAndPrivacyContent =>
-      'Les calculs sont effectués sur votre appareil. La quantité cible et les tailles ne sont ni enregistrées ni envoyées et disparaissent à la fermeture de l’app ; seules la langue et l’apparence choisies sont stockées sur l’appareil. Une bannière publicitaire standard s’affiche en bas de l’écran et nécessite une connexion Internet.';
+      'Les calculs sont effectués sur votre appareil et rien n’est envoyé à un serveur. La dernière quantité cible, les tailles et le résultat sont enregistrés sur cet appareil et restaurés à la prochaine ouverture de l’app ; Réinitialiser les efface. La langue et l’apparence choisies sont aussi stockées sur l’appareil. Une bannière publicitaire standard s’affiche en bas de l’écran et nécessite une connexion Internet.';
 
   @override
   String get adPrivacyOptions => 'Confidentialité des publicités';
@@ -177,4 +177,16 @@ class AppLocalizationsFr extends AppLocalizations {
   @override
   String get adPrivacyError =>
       'Les options de confidentialité sont indisponibles. Réessayez plus tard.';
+
+  @override
+  String get copyResultTooltip => 'Copier le résultat';
+
+  @override
+  String get shareResultTooltip => 'Partager le résultat';
+
+  @override
+  String get resultCopied => 'Résultat copié';
+
+  @override
+  String get tryExample => 'Essayer l’exemple';
 }

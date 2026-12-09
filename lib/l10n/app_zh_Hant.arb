@@ -44,7 +44,11 @@
   "helpLimitsTitle": "驗證與限制",
   "helpLimitsContent": "目標數量和每個包裝規格都必須是 1 到 100000 的整數。請輸入 1 至 5 個不同規格，逗號之間不可留空。只比較數量，不考慮價格、重量、尺寸、庫存、替代品、運送、保存期限或賣家的混搭規則。",
   "helpDataAndPrivacyTitle": "本機資料與廣告",
-  "helpDataAndPrivacyContent": "計算在裝置上完成。目標數量和包裝規格不會被儲存或傳送，關閉應用程式後即清除；裝置上只儲存您選擇的語言和外觀。畫面底部會顯示標準橫幅廣告，載入廣告需要網路連線。",
+  "helpDataAndPrivacyContent": "計算在裝置上完成，不會向伺服器傳送任何內容。您最近輸入的目標數量、包裝規格和結果會儲存在此裝置上，並在下次開啟應用程式時還原；點選重設即可刪除。您選擇的語言和外觀也會儲存在裝置上。畫面底部會顯示標準橫幅廣告，載入廣告需要網路連線。",
   "adPrivacyOptions": "廣告隱私選項",
-  "adPrivacyError": "暫時無法開啟隱私選項，請稍後再試。"
+  "adPrivacyError": "暫時無法開啟隱私選項，請稍後再試。",
+  "copyResultTooltip": "複製結果",
+  "shareResultTooltip": "分享結果",
+  "resultCopied": "已複製結果",
+  "tryExample": "試用範例"
 }

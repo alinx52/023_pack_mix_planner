@@ -168,7 +168,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get helpDataAndPrivacyContent =>
-      'Berekeningen gebeuren op je apparaat. Doelhoeveelheid en groottes worden niet opgeslagen of verzonden en verdwijnen als je de app sluit; alleen je gekozen taal en weergave worden op het apparaat bewaard. Onderaan het scherm staat een standaard banneradvertentie die een internetverbinding nodig heeft.';
+      'Berekeningen gebeuren op je apparaat en er wordt niets naar een server verzonden. Je laatste doelhoeveelheid, groottes en resultaat worden op dit apparaat bewaard en de volgende keer dat je de app opent hersteld; Herstellen wist ze. Je gekozen taal en weergave worden ook op het apparaat bewaard. Onderaan het scherm staat een standaard banneradvertentie die een internetverbinding nodig heeft.';
 
   @override
   String get adPrivacyOptions => 'Privacyopties voor advertenties';
@@ -176,4 +176,16 @@ class AppLocalizationsNl extends AppLocalizations {
   @override
   String get adPrivacyError =>
       'De privacyopties zijn niet beschikbaar. Probeer het later opnieuw.';
+
+  @override
+  String get copyResultTooltip => 'Resultaat kopiëren';
+
+  @override
+  String get shareResultTooltip => 'Resultaat delen';
+
+  @override
+  String get resultCopied => 'Resultaat gekopieerd';
+
+  @override
+  String get tryExample => 'Voorbeeld proberen';
 }

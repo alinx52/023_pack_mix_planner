@@ -166,7 +166,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get helpDataAndPrivacyContent =>
-      'Việc tính toán diễn ra trên thiết bị của bạn. Số lượng mục tiêu và kích cỡ gói không được lưu hay gửi đi và sẽ mất khi đóng ứng dụng; chỉ ngôn ngữ và giao diện bạn chọn được lưu trên thiết bị. Một quảng cáo biểu ngữ tiêu chuẩn hiển thị ở cuối màn hình và cần kết nối internet.';
+      'Việc tính toán diễn ra trên thiết bị của bạn và không có gì được gửi lên máy chủ. Số lượng mục tiêu, kích cỡ gói và kết quả gần nhất được lưu trên thiết bị này và khôi phục vào lần mở ứng dụng tiếp theo; Đặt lại sẽ xóa chúng. Ngôn ngữ và giao diện bạn chọn cũng được lưu trên thiết bị. Một quảng cáo biểu ngữ tiêu chuẩn hiển thị ở cuối màn hình và cần kết nối internet.';
 
   @override
   String get adPrivacyOptions => 'Tùy chọn quyền riêng tư quảng cáo';
@@ -174,4 +174,16 @@ class AppLocalizationsVi extends AppLocalizations {
   @override
   String get adPrivacyError =>
       'Tùy chọn quyền riêng tư hiện không khả dụng. Vui lòng thử lại sau.';
+
+  @override
+  String get copyResultTooltip => 'Sao chép kết quả';
+
+  @override
+  String get shareResultTooltip => 'Chia sẻ kết quả';
+
+  @override
+  String get resultCopied => 'Đã sao chép kết quả';
+
+  @override
+  String get tryExample => 'Thử ví dụ';
 }

@@ -44,7 +44,11 @@
   "helpLimitsTitle": "Validazione e limitazioni",
   "helpLimitsContent": "La quantità obiettivo e ogni dimensione di confezione devono essere numeri interi da 1 a 100000. Inserisci da 1 a 5 dimensioni diverse, senza voci vuote tra le virgole. Si confrontano solo le quantità: prezzo, peso, ingombro, scorte, sostituzioni, spedizione, scadenza e regole di combinazione del venditore non sono considerati.",
   "helpDataAndPrivacyTitle": "Dati locali e annunci",
-  "helpDataAndPrivacyContent": "I calcoli avvengono sul dispositivo. La quantità obiettivo e le dimensioni non vengono salvate né inviate e si cancellano alla chiusura dell’app; sul dispositivo vengono salvati solo la lingua e l’aspetto scelti. In fondo allo schermo compare un banner pubblicitario standard che richiede una connessione a Internet.",
+  "helpDataAndPrivacyContent": "I calcoli avvengono sul dispositivo e nulla viene inviato a un server. L’ultima quantità obiettivo, le dimensioni e il risultato vengono salvati su questo dispositivo e ripristinati alla successiva apertura dell’app; Reimposta li elimina. Anche la lingua e l’aspetto scelti vengono salvati sul dispositivo. In fondo allo schermo compare un banner pubblicitario standard che richiede una connessione a Internet.",
   "adPrivacyOptions": "Privacy degli annunci",
-  "adPrivacyError": "Le opzioni sulla privacy non sono disponibili. Riprova più tardi."
+  "adPrivacyError": "Le opzioni sulla privacy non sono disponibili. Riprova più tardi.",
+  "copyResultTooltip": "Copia risultato",
+  "shareResultTooltip": "Condividi risultato",
+  "resultCopied": "Risultato copiato",
+  "tryExample": "Prova esempio"
 }

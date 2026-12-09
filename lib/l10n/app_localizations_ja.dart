@@ -163,11 +163,23 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get helpDataAndPrivacyContent =>
-      '計算は端末上で行われます。目標数量とパックサイズは保存も送信もされず、アプリを閉じると消えます。端末に保存されるのは選択した言語と表示スタイルだけです。画面下部に標準バナー広告が表示され、広告の読み込みにはインターネット接続が必要です。';
+      '計算は端末上で行われ、サーバーには何も送信されません。最後に入力した目標数量・パックサイズと結果はこの端末に保存され、次回アプリを開いたときに復元されます。リセットするとこれらは削除されます。選択した言語と表示スタイルも端末に保存されます。画面下部に標準バナー広告が表示され、広告の読み込みにはインターネット接続が必要です。';
 
   @override
   String get adPrivacyOptions => '広告のプライバシー設定';
 
   @override
   String get adPrivacyError => 'プライバシー設定を開けません。後でもう一度お試しください。';
+
+  @override
+  String get copyResultTooltip => '結果をコピー';
+
+  @override
+  String get shareResultTooltip => '結果を共有';
+
+  @override
+  String get resultCopied => '結果をコピーしました';
+
+  @override
+  String get tryExample => '例を試す';
 }

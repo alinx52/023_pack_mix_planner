@@ -163,11 +163,23 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get helpDataAndPrivacyContent =>
-      '계산은 기기에서 이루어집니다. 목표 수량과 포장 단위는 저장하거나 전송하지 않으며 앱을 닫으면 사라지고, 기기에는 선택한 언어와 화면 스타일만 저장됩니다. 화면 하단에 표준 배너 광고가 표시되며 광고를 불러오려면 인터넷 연결이 필요합니다.';
+      '계산은 기기에서 이루어지며 서버로 전송되는 정보는 없습니다. 마지막으로 입력한 목표 수량, 포장 단위와 결과는 이 기기에 저장되어 다음에 앱을 열 때 복원되며, 초기화를 누르면 삭제됩니다. 선택한 언어와 화면 스타일도 기기에 저장됩니다. 화면 하단에 표준 배너 광고가 표시되며 광고를 불러오려면 인터넷 연결이 필요합니다.';
 
   @override
   String get adPrivacyOptions => '광고 개인정보 설정';
 
   @override
   String get adPrivacyError => '개인정보 설정을 열 수 없습니다. 나중에 다시 시도하세요.';
+
+  @override
+  String get copyResultTooltip => '결과 복사';
+
+  @override
+  String get shareResultTooltip => '결과 공유';
+
+  @override
+  String get resultCopied => '결과를 복사했습니다';
+
+  @override
+  String get tryExample => '예시로 해 보기';
 }

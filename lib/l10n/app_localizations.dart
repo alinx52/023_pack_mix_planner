@@ -394,7 +394,7 @@ abstract class AppLocalizations {
   /// No description provided for @helpDataAndPrivacyContent.
   ///
   /// In en, this message translates to:
-  /// **'Calculations run on your device. Your target and pack sizes are not saved or sent and are cleared when you close the app; only your language and appearance choices are stored on the device. A standard banner ad appears at the bottom of the screen and needs an internet connection.'**
+  /// **'Calculations run on your device and nothing is sent to a server. Your latest target, pack sizes and result are saved on this device and restored the next time you open the app; Reset removes them. Your language and appearance choices are also stored on the device. A standard banner ad appears at the bottom of the screen and needs an internet connection.'**
   String get helpDataAndPrivacyContent;
 
   /// No description provided for @adPrivacyOptions.
@@ -408,6 +408,30 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Privacy options are unavailable. Please try again later.'**
   String get adPrivacyError;
+
+  /// No description provided for @copyResultTooltip.
+  ///
+  /// In en, this message translates to:
+  /// **'Copy result'**
+  String get copyResultTooltip;
+
+  /// No description provided for @shareResultTooltip.
+  ///
+  /// In en, this message translates to:
+  /// **'Share result'**
+  String get shareResultTooltip;
+
+  /// No description provided for @resultCopied.
+  ///
+  /// In en, this message translates to:
+  /// **'Result copied'**
+  String get resultCopied;
+
+  /// No description provided for @tryExample.
+  ///
+  /// In en, this message translates to:
+  /// **'Try example'**
+  String get tryExample;
 }
 
 class _AppLocalizationsDelegate

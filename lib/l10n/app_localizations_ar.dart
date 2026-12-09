@@ -166,7 +166,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get helpDataAndPrivacyContent =>
-      'تتم الحسابات على جهازك. لا تُحفظ الكمية المطلوبة ولا أحجام العبوات ولا تُرسل، وتُمحى عند إغلاق التطبيق؛ ولا يُحفظ على الجهاز سوى اللغة والمظهر اللذين اخترتهما. يظهر إعلان بانر قياسي أسفل الشاشة ويحتاج إلى اتصال بالإنترنت.';
+      'تتم الحسابات على جهازك ولا يُرسل أي شيء إلى خادم. تُحفظ آخر كمية مطلوبة وأحجام العبوات والنتيجة على هذا الجهاز وتُستعاد عند فتح التطبيق في المرة القادمة، ويؤدي زر «إعادة ضبط» إلى حذفها. كما تُحفظ اللغة والمظهر اللذان اخترتهما على الجهاز. يظهر إعلان بانر قياسي أسفل الشاشة ويحتاج إلى اتصال بالإنترنت.';
 
   @override
   String get adPrivacyOptions => 'خيارات خصوصية الإعلانات';
@@ -174,4 +174,16 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get adPrivacyError =>
       'خيارات الخصوصية غير متاحة. يُرجى المحاولة لاحقًا.';
+
+  @override
+  String get copyResultTooltip => 'نسخ النتيجة';
+
+  @override
+  String get shareResultTooltip => 'مشاركة النتيجة';
+
+  @override
+  String get resultCopied => 'تم نسخ النتيجة';
+
+  @override
+  String get tryExample => 'تجربة المثال';
 }

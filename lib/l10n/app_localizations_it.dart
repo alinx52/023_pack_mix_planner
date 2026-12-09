@@ -167,7 +167,7 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get helpDataAndPrivacyContent =>
-      'I calcoli avvengono sul dispositivo. La quantità obiettivo e le dimensioni non vengono salvate né inviate e si cancellano alla chiusura dell’app; sul dispositivo vengono salvati solo la lingua e l’aspetto scelti. In fondo allo schermo compare un banner pubblicitario standard che richiede una connessione a Internet.';
+      'I calcoli avvengono sul dispositivo e nulla viene inviato a un server. L’ultima quantità obiettivo, le dimensioni e il risultato vengono salvati su questo dispositivo e ripristinati alla successiva apertura dell’app; Reimposta li elimina. Anche la lingua e l’aspetto scelti vengono salvati sul dispositivo. In fondo allo schermo compare un banner pubblicitario standard che richiede una connessione a Internet.';
 
   @override
   String get adPrivacyOptions => 'Privacy degli annunci';
@@ -175,4 +175,16 @@ class AppLocalizationsIt extends AppLocalizations {
   @override
   String get adPrivacyError =>
       'Le opzioni sulla privacy non sono disponibili. Riprova più tardi.';
+
+  @override
+  String get copyResultTooltip => 'Copia risultato';
+
+  @override
+  String get shareResultTooltip => 'Condividi risultato';
+
+  @override
+  String get resultCopied => 'Risultato copiato';
+
+  @override
+  String get tryExample => 'Prova esempio';
 }

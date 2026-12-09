@@ -169,7 +169,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get helpDataAndPrivacyContent =>
-      'Os cálculos são feitos no seu dispositivo. A quantidade desejada e os tamanhos não são salvos nem enviados e são apagados ao fechar o app; apenas o idioma e a aparência escolhidos ficam salvos no dispositivo. Um banner de anúncio padrão aparece na parte inferior da tela e precisa de conexão com a internet.';
+      'Os cálculos são feitos no seu dispositivo e nada é enviado a um servidor. A última quantidade desejada, os tamanhos e o resultado ficam salvos neste dispositivo e são restaurados na próxima vez que você abrir o app; Redefinir os apaga. O idioma e a aparência escolhidos também ficam salvos no dispositivo. Um banner de anúncio padrão aparece na parte inferior da tela e precisa de conexão com a internet.';
 
   @override
   String get adPrivacyOptions => 'Privacidade dos anúncios';
@@ -177,6 +177,18 @@ class AppLocalizationsPt extends AppLocalizations {
   @override
   String get adPrivacyError =>
       'As opções de privacidade estão indisponíveis. Tente novamente mais tarde.';
+
+  @override
+  String get copyResultTooltip => 'Copiar resultado';
+
+  @override
+  String get shareResultTooltip => 'Compartilhar resultado';
+
+  @override
+  String get resultCopied => 'Resultado copiado';
+
+  @override
+  String get tryExample => 'Testar exemplo';
 }
 
 /// The translations for Portuguese, as used in Brazil (`pt_BR`).
@@ -343,7 +355,7 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
 
   @override
   String get helpDataAndPrivacyContent =>
-      'Os cálculos são feitos no seu dispositivo. A quantidade desejada e os tamanhos não são salvos nem enviados e são apagados ao fechar o app; apenas o idioma e a aparência escolhidos ficam salvos no dispositivo. Um banner de anúncio padrão aparece na parte inferior da tela e precisa de conexão com a internet.';
+      'Os cálculos são feitos no seu dispositivo e nada é enviado a um servidor. A última quantidade desejada, os tamanhos e o resultado ficam salvos neste dispositivo e são restaurados na próxima vez que você abrir o app; Redefinir os apaga. O idioma e a aparência escolhidos também ficam salvos no dispositivo. Um banner de anúncio padrão aparece na parte inferior da tela e precisa de conexão com a internet.';
 
   @override
   String get adPrivacyOptions => 'Privacidade dos anúncios';
@@ -351,4 +363,16 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
   @override
   String get adPrivacyError =>
       'As opções de privacidade estão indisponíveis. Tente novamente mais tarde.';
+
+  @override
+  String get copyResultTooltip => 'Copiar resultado';
+
+  @override
+  String get shareResultTooltip => 'Compartilhar resultado';
+
+  @override
+  String get resultCopied => 'Resultado copiado';
+
+  @override
+  String get tryExample => 'Testar exemplo';
 }

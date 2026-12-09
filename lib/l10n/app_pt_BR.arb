@@ -44,7 +44,11 @@
   "helpLimitsTitle": "Validação e limites",
   "helpLimitsContent": "A quantidade desejada e cada tamanho de pacote devem ser números inteiros de 1 a 100000. Informe de 1 a 5 tamanhos diferentes, sem entradas vazias entre as vírgulas. Só as quantidades são comparadas: preço, peso, dimensões, estoque, substituições, frete, validade e regras de combinação do vendedor não são considerados.",
   "helpDataAndPrivacyTitle": "Dados locais e anúncios",
-  "helpDataAndPrivacyContent": "Os cálculos são feitos no seu dispositivo. A quantidade desejada e os tamanhos não são salvos nem enviados e são apagados ao fechar o app; apenas o idioma e a aparência escolhidos ficam salvos no dispositivo. Um banner de anúncio padrão aparece na parte inferior da tela e precisa de conexão com a internet.",
+  "helpDataAndPrivacyContent": "Os cálculos são feitos no seu dispositivo e nada é enviado a um servidor. A última quantidade desejada, os tamanhos e o resultado ficam salvos neste dispositivo e são restaurados na próxima vez que você abrir o app; Redefinir os apaga. O idioma e a aparência escolhidos também ficam salvos no dispositivo. Um banner de anúncio padrão aparece na parte inferior da tela e precisa de conexão com a internet.",
   "adPrivacyOptions": "Privacidade dos anúncios",
-  "adPrivacyError": "As opções de privacidade estão indisponíveis. Tente novamente mais tarde."
+  "adPrivacyError": "As opções de privacidade estão indisponíveis. Tente novamente mais tarde.",
+  "copyResultTooltip": "Copiar resultado",
+  "shareResultTooltip": "Compartilhar resultado",
+  "resultCopied": "Resultado copiado",
+  "tryExample": "Testar exemplo"
 }

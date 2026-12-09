@@ -8,10 +8,13 @@ import 'package:url_launcher/url_launcher.dart';
 
 import 'ad_banner.dart';
 import 'app_config.dart';
+import 'app_haptics.dart';
 import 'app_language_menu.dart';
 import 'design_system.dart';
 import 'l10n/app_localizations.dart';
 import 'pack_mix_calculator.dart';
+import 'session_store.dart';
+import 'task_actions.dart';
 
 class HomePage extends StatefulWidget {
   const HomePage({
@@ -38,6 +41,22 @@ class _HomePageState extends State<HomePage> {
   String? _targetError;
   String? _packSizesError;
   PackMixResult? _result;
+  bool _restoring = false;
+  String? _savedTarget;
+  String? _savedPackSizes;
+  PackMixResult? _savedResult;
+
+  // The HelpPage example: target 26 with pack sizes 6 and 10.
+  static const _exampleTarget = '26';
+  static const _examplePackSizes = '6, 10';
+
+  @override
+  void initState() {
+    super.initState();
+    _targetController.addListener(_onInputChanged);
+    _packSizesController.addListener(_onInputChanged);
+    unawaited(_restoreSession());
+  }
 
   @override
   void dispose() {
@@ -46,19 +65,150 @@ class _HomePageState extends State<HomePage> {
     super.dispose();
   }
 
+  bool get _showTryExample =>
+      _result == null &&
+      _targetController.text.isEmpty &&
+      _packSizesController.text.isEmpty;
+
+  void _onInputChanged() {
+    // Rebuild to show or hide the try-example action, and keep the latest
+    // typed inputs so a relaunch resumes them even without a new calculation.
+    if (mounted) {
+      setState(() {});
+    }
+    _saveSession();
+  }
+
+  /// Saves the current input text and, separately, the last valid result.
+  /// The result is stored as calculated so restoring never recalculates it
+  /// from inputs that were edited or invalid after that calculation.
+  void _saveSession() {
+    if (_restoring) {
+      return;
+    }
+    final target = _targetController.text;
+    final packSizes = _packSizesController.text;
+    final result = _result;
+    if (target == _savedTarget &&
+        packSizes == _savedPackSizes &&
+        identical(result, _savedResult)) {
+      return;
+    }
+    _savedTarget = target;
+    _savedPackSizes = packSizes;
+    _savedResult = result;
+    if (target.isEmpty && packSizes.isEmpty && result == null) {
+      unawaited(AppSessionStore.clear());
+      return;
+    }
+    unawaited(
+      AppSessionStore.save({
+        'target': target,
+        'packSizes': packSizes,
+        if (result != null)
+          'result': {
+            'target': result.target,
+            'packSizes': result.packSizes,
+            'counts': result.counts,
+            'totalUnits': result.totalUnits,
+          },
+      }),
+    );
+  }
+
+  Future<void> _restoreSession() async {
+    final saved = await AppSessionStore.load();
+    if (saved == null || !mounted) {
+      return;
+    }
+    // Typing that started before the restore finished wins.
+    if (_targetController.text.isNotEmpty ||
+        _packSizesController.text.isNotEmpty) {
+      return;
+    }
+    final target = saved['target'];
+    final packSizes = saved['packSizes'];
+    if (target is! String || packSizes is! String) {
+      return;
+    }
+    final result = _decodeResult(saved['result']);
+    _restoring = true;
+    try {
+      _targetController.text = target;
+      _packSizesController.text = packSizes;
+    } finally {
+      _restoring = false;
+    }
+    _savedTarget = target;
+    _savedPackSizes = packSizes;
+    _savedResult = result;
+    setState(() => _result = result);
+  }
+
+  static PackMixResult? _decodeResult(Object? raw) {
+    if (raw is! Map) {
+      return null;
+    }
+    final target = raw['target'];
+    final totalUnits = raw['totalUnits'];
+    final packSizes = raw['packSizes'];
+    final counts = raw['counts'];
+    if (target is! int ||
+        totalUnits is! int ||
+        packSizes is! List ||
+        counts is! List ||
+        packSizes.isEmpty ||
+        packSizes.length != counts.length ||
+        packSizes.any((value) => value is! int || value <= 0) ||
+        counts.any((value) => value is! int || value < 0)) {
+      return null;
+    }
+    final sizes = List<int>.unmodifiable(packSizes.cast<int>());
+    final packCounts = List<int>.unmodifiable(counts.cast<int>());
+    var sum = 0;
+    for (var index = 0; index < sizes.length; index++) {
+      sum += sizes[index] * packCounts[index];
+    }
+    if (target <= 0 || sum != totalUnits || totalUnits < target) {
+      return null;
+    }
+    return PackMixResult(
+      packSizes: sizes,
+      counts: packCounts,
+      totalUnits: totalUnits,
+      target: target,
+    );
+  }
+
+  void _tryExample() {
+    _targetController.text = _exampleTarget;
+    _packSizesController.text = _examplePackSizes;
+    _findMix();
+  }
+
   void _findMix() {
     final localizations = AppLocalizations.of(context);
     final targetValidation = _parseTarget(localizations);
     final packValidation = _parsePackSizes(localizations);
+    final valid =
+        targetValidation.value != null && packValidation.value != null;
     setState(() {
       _targetError = targetValidation.error;
       _packSizesError = packValidation.error;
-      if (targetValidation.value != null && packValidation.value != null) {
+      if (valid) {
         final sizes = packValidation.value!;
         _packSizesController.text = sizes.join(', ');
         _result = PackMixCalculator.calculate(targetValidation.value!, sizes);
       }
     });
+    // Save after every submission, valid or not, so the latest inputs and the
+    // last valid result both survive a relaunch.
+    _saveSession();
+    if (valid) {
+      AppHaptics.success();
+    } else {
+      AppHaptics.error();
+    }
   }
 
   _Validation<int> _parseTarget(AppLocalizations localizations) {
@@ -131,6 +281,7 @@ class _HomePageState extends State<HomePage> {
       _packSizesError = null;
       _result = null;
     });
+    _saveSession();
   }
 
   @override
@@ -232,6 +383,13 @@ class _HomePageState extends State<HomePage> {
                             ),
                           ],
                         ),
+                        if (_showTryExample) ...[
+                          const SizedBox(height: 8),
+                          Align(
+                            alignment: AlignmentDirectional.centerStart,
+                            child: TryExampleButton(onPressed: _tryExample),
+                          ),
+                        ],
                         if (_result case final result?) ...[
                           const SizedBox(height: 16),
                           _ResultPanel(result: result),
@@ -295,6 +453,9 @@ class _ResultPanel extends StatelessWidget {
                     style: Theme.of(context).textTheme.titleMedium,
                   ),
                 ),
+                ResultActions(
+                  text: resultSummary(localizations, result, usedIndexes),
+                ),
               ],
             ),
             const SizedBox(height: 12),
@@ -326,6 +487,27 @@ class _ResultPanel extends StatelessWidget {
       ),
     );
   }
+}
+
+/// Plain-text form of a result for copy and share, built from ARB strings.
+String resultSummary(
+  AppLocalizations localizations,
+  PackMixResult result,
+  List<int> usedIndexes,
+) {
+  return [
+    localizations.bestMix,
+    for (final index in usedIndexes)
+      localizations.mixLine(
+        result.counts[index],
+        result.packSizes[index],
+        result.counts[index] * result.packSizes[index],
+      ),
+    localizations.totalUnits(result.totalUnits),
+    localizations.targetQuantityResult(result.target),
+    localizations.surplus(result.surplus),
+    localizations.totalPacks(result.totalPacks),
+  ].join('\n');
 }
 
 class _MetricLine extends StatelessWidget {

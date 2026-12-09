@@ -166,7 +166,7 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get helpDataAndPrivacyContent =>
-      'गणना आपके डिवाइस पर होती है। लक्षित मात्रा और पैक आकार न सहेजे जाते हैं न भेजे जाते हैं, और ऐप बंद करने पर मिट जाते हैं; डिवाइस पर सिर्फ़ आपकी चुनी हुई भाषा और रूप सहेजे जाते हैं। स्क्रीन के नीचे एक सामान्य बैनर विज्ञापन दिखता है, जिसके लिए इंटरनेट कनेक्शन चाहिए।';
+      'गणना आपके डिवाइस पर होती है और किसी सर्वर पर कुछ नहीं भेजा जाता। आपकी पिछली लक्षित मात्रा, पैक आकार और परिणाम इसी डिवाइस पर सहेजे जाते हैं और अगली बार ऐप खोलने पर वापस आ जाते हैं; रीसेट करें इन्हें हटा देता है। आपकी चुनी हुई भाषा और रूप भी डिवाइस पर सहेजे जाते हैं। स्क्रीन के नीचे एक सामान्य बैनर विज्ञापन दिखता है, जिसके लिए इंटरनेट कनेक्शन चाहिए।';
 
   @override
   String get adPrivacyOptions => 'विज्ञापन निजता विकल्प';
@@ -174,4 +174,16 @@ class AppLocalizationsHi extends AppLocalizations {
   @override
   String get adPrivacyError =>
       'निजता विकल्प उपलब्ध नहीं हैं। कृपया बाद में फिर कोशिश करें।';
+
+  @override
+  String get copyResultTooltip => 'परिणाम कॉपी करें';
+
+  @override
+  String get shareResultTooltip => 'परिणाम साझा करें';
+
+  @override
+  String get resultCopied => 'परिणाम कॉपी हो गया';
+
+  @override
+  String get tryExample => 'उदाहरण आज़माएँ';
 }

@@ -170,7 +170,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get helpDataAndPrivacyContent =>
-      'Los cálculos se hacen en tu dispositivo. La cantidad objetivo y los tamaños no se guardan ni se envían y se borran al cerrar la app; solo se guardan en el dispositivo el idioma y la apariencia elegidos. En la parte inferior de la pantalla aparece un banner publicitario estándar que necesita conexión a internet.';
+      'Los cálculos se hacen en tu dispositivo y no se envía nada a ningún servidor. La última cantidad objetivo, los tamaños y el resultado se guardan en este dispositivo y se restauran la próxima vez que abras la app; Restablecer los borra. El idioma y la apariencia elegidos también se guardan en el dispositivo. En la parte inferior de la pantalla aparece un banner publicitario estándar que necesita conexión a internet.';
 
   @override
   String get adPrivacyOptions => 'Opciones de privacidad publicitaria';
@@ -178,4 +178,16 @@ class AppLocalizationsEs extends AppLocalizations {
   @override
   String get adPrivacyError =>
       'Las opciones de privacidad no están disponibles. Inténtalo más tarde.';
+
+  @override
+  String get copyResultTooltip => 'Copiar resultado';
+
+  @override
+  String get shareResultTooltip => 'Compartir resultado';
+
+  @override
+  String get resultCopied => 'Resultado copiado';
+
+  @override
+  String get tryExample => 'Probar ejemplo';
 }

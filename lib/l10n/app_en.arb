@@ -99,7 +99,11 @@
   "helpLimitsTitle": "Validation & Limitations",
   "helpLimitsContent": "The target and each pack size must be a whole number from 1 to 100000. Enter 1 to 5 different pack sizes with no empty entries between commas. Only quantities are compared: price, weight, dimensions, stock, substitutions, shipping, expiry and seller mixing rules are not considered.",
   "helpDataAndPrivacyTitle": "Local Data & Ads",
-  "helpDataAndPrivacyContent": "Calculations run on your device. Your target and pack sizes are not saved or sent and are cleared when you close the app; only your language and appearance choices are stored on the device. A standard banner ad appears at the bottom of the screen and needs an internet connection.",
+  "helpDataAndPrivacyContent": "Calculations run on your device and nothing is sent to a server. Your latest target, pack sizes and result are saved on this device and restored the next time you open the app; Reset removes them. Your language and appearance choices are also stored on the device. A standard banner ad appears at the bottom of the screen and needs an internet connection.",
   "adPrivacyOptions": "Ad privacy options",
-  "adPrivacyError": "Privacy options are unavailable. Please try again later."
+  "adPrivacyError": "Privacy options are unavailable. Please try again later.",
+  "copyResultTooltip": "Copy result",
+  "shareResultTooltip": "Share result",
+  "resultCopied": "Result copied",
+  "tryExample": "Try example"
 }
